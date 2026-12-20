@@ -14,11 +14,11 @@
 <meta property="og:description" content="KnowTrail 教团队用 AI agent 完成实际工作，并帮企业找出、砍掉账单里多花的钱。全程线上，面向中小企业。">
 <meta property="og:url" content="https://knowtrail.ai/zh/">
 <meta property="og:locale" content="zh_CN">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%237a8174' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%23568203'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%237a8174' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%239db36f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131512);--ink:light-dark(#141613,#f0f2ec);--mute:light-dark(#555b50,#a9b0a2);--green:light-dark(#568203,#a4c85a);--lit:light-dark(#a4c85a,#4c7303);--fill:#568203;--grey:light-dark(#7a8174,#8d9586);--pale:light-dark(#f2f4ec,#1c1f1a);--rule:light-dark(#d9ddd1,#343930);--card:light-dark(#ffffff,#181b16)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131512);--ink:light-dark(#141613,#f0f2ec);--mute:light-dark(#555b50,#a9b0a2);--green:light-dark(#627a3a,#c0cfa0);--lit:light-dark(#c0cfa0,#627a3a);--fill:#bccd98;--on:#1b2012;--grey:light-dark(#7a8174,#8d9586);--pale:light-dark(#f2f4ec,#1c1f1a);--rule:light-dark(#d9ddd1,#343930);--card:light-dark(#ffffff,#181b16)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -138,16 +138,17 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 @media(max-width:720px){.two,.why,.fit,.close .wrap{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stat,.stat+.stat{padding:18px 0;border-right:0;border-bottom:1px solid var(--rule)}nav .links{display:none}}
 @media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:52px minmax(0,1fr)}.step svg{width:48px;height:48px}}
 @media(prefers-reduced-motion:reduce){.tok{display:none}}
-.btn,.close{background:var(--fill)}
-.close .btn{background:#fff;color:#456a02}
-.close .btn:focus-visible{outline-color:#fff}
+.btn,.close{background:var(--fill);color:var(--on)}
+.close h2{color:var(--on)}
+.close .btn{background:var(--on);color:#fff}
+.close .btn:focus-visible{outline-color:var(--on)}
 .pkg.main .note{color:var(--lit)}
 #savings .result .big{color:var(--lit)}
 .year i{background:var(--fill)}
 .year i:nth-child(-n+3){background:var(--grey)}
-.bill .bars i{background:light-dark(#bcc1b4,#6d7467)}
+.bill .bars i{background:light-dark(#8f948a,#6d7467)}
 .bill .bars i+i{background:var(--fill)}
-mark{background:var(--fill);color:#fff;padding:3px 10px;border-radius:4px}
+mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 h1,h2,h3,.logo+*{letter-spacing:0}
 h1,h2,h3{font-family:"Source Serif 4","Songti SC","Noto Serif SC","Source Han Serif SC","SimSun",serif;line-height:1.3;letter-spacing:0}
 h3{line-height:1.4}
@@ -158,7 +159,7 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
 </head>
 <body>
 <nav>
-  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#568203"/></svg>KnowTrail</a>
+  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#9db36f"/></svg>KnowTrail</a>
   <div class="links"><a href="#consulting">AI 落地咨询</a><a href="#price">咨询价格</a><a href="#savings">帮你省钱</a><a href="#case">我们自己的账单</a><a href="#fit">适合谁</a></div>
   <a class="lang" href="../" lang="en" hreflang="en">English</a>
   <a class="btn" href="#call">预约通话</a>
