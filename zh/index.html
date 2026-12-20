@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KnowTrail | 帮中小企业省钱，让 AI 真正干活</title>
+<meta name="description" content="KnowTrail 帮企业找出并砍掉账单里多花的钱，再教团队用 AI agent 完成实际工作。全程线上，面向中小企业。">
+<link rel="canonical" href="https://knowtrail.ai/zh/">
+<link rel="alternate" hreflang="en" href="https://knowtrail.ai/">
+<link rel="alternate" hreflang="zh-Hans" href="https://knowtrail.ai/zh/">
+<link rel="alternate" hreflang="x-default" href="https://knowtrail.ai/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KnowTrail | 帮中小企业省钱，让 AI 真正干活">
+<meta property="og:description" content="KnowTrail 帮企业找出并砍掉账单里多花的钱，再教团队用 AI agent 完成实际工作。全程线上，面向中小企业。">
+<meta property="og:url" content="https://knowtrail.ai/zh/">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%232e6f8e' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%23e3120b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4a5560,#a9b6bf);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#6fb2d1);--pale:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd9de,#2a3a44);--card:light-dark(#ffffff,#132027)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.2vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
+.logo svg{width:28px;height:28px}
+nav .links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute);padding:10px 0}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.hero .lede{font-size:18px;color:var(--mute);max-width:36em}
+.hero .lede b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.loopbox{margin-top:clamp(24px,3vw,40px);background:var(--pale);border-radius:6px}
+.fig{position:relative;height:clamp(340px,40vw,440px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:600 14px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--pale);stroke-width:4px}
+.fig .small{font-weight:500;font-size:13px;fill:var(--mute)}
+.cap{padding:0 20px 16px;font-size:14px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:28px}
+.stat{padding:22px 24px 8px 0;border-right:1px solid var(--rule)}
+.stat+.stat{padding-left:24px}
+.stat:last-child{border-right:0}
+.stat .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;color:var(--red);white-space:nowrap}
+.stat p{margin-top:10px;max-width:24em}
+.src{margin-top:18px;font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 56px;align-items:start}
+.steps{display:grid;gap:0;counter-reset:s}
+.step{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 20px;padding:22px 0;border-top:1px solid var(--rule)}
+.step:last-child{border-bottom:1px solid var(--rule)}
+.step svg{width:64px;height:64px;grid-row:span 2}
+.step p{color:var(--mute)}
+.panel{background:var(--pale)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:20px}
+.item h3{font-size:18px;margin-bottom:8px}
+.item p{font-size:15px;color:var(--mute)}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:28px}
+.fit ul{margin:12px 0 0;padding:0;list-style:none}
+.fit li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative}
+.fit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--slate)}
+.fit .no li::before{background:transparent;border:2px solid var(--mute)}
+.pkgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}
+.pkg{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:12px}
+.pkg.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pkg .when{font-size:14px;color:var(--mute)}
+.pkg.main .when,.pkg.main p,.pkg.main li{color:color-mix(in srgb,var(--bg) 85%,transparent)}
+.pkg .amt{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(44px,5vw,60px);font-weight:700;line-height:1;white-space:nowrap}
+.pkg .amt span{font-size:.4em;font-weight:600}
+.pkg p{color:var(--mute);font-size:15px}
+.pkg ul{margin:0;padding:0;list-style:none;font-size:15px}
+.pkg li{padding:8px 0;border-top:1px solid var(--rule)}
+.pkg.main li{border-top-color:color-mix(in srgb,var(--bg) 25%,transparent)}
+.pkg .note{margin-top:auto;font-size:14px;font-weight:600;color:var(--red)}
+.pkg.main .note{color:var(--red)}
+.terms{margin-top:18px;font-size:15px;color:var(--mute)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 56px;margin-top:clamp(36px,5vw,56px);align-items:start}
+.why p+p{margin-top:14px}
+.why p{color:var(--mute)}
+.close{background:var(--red);color:#fff}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.close .btn{background:#fff;color:#b00d07}
+.close .addr{margin-top:10px;font-size:15px;opacity:.9}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;margin-top:28px;align-items:start}
+.inputs{display:grid;gap:14px}
+.inputs label{display:grid;grid-template-columns:minmax(0,1fr) 7.5em;gap:12px;align-items:center;font-size:15px}
+.inputs input{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 10px;border:1.5px solid var(--rule);border-radius:4px;background:var(--card);color:var(--ink);text-align:right;width:100%}
+.inputs input:focus-visible{outline:3px solid var(--slate);outline-offset:1px}
+.result{background:var(--ink);color:var(--bg);border-radius:6px;padding:clamp(22px,3vw,36px)}
+.result .big{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;white-space:nowrap}
+.result .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);font-size:15px}
+.result .row b{white-space:nowrap}
+.result .note{margin-top:12px;font-size:13px;opacity:.8}
+.research{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.research .item .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:40px;line-height:1;color:var(--red);margin-bottom:8px;white-space:nowrap}
+.research .item .s{margin-top:10px;font-size:13px;color:var(--mute)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,40px)}
+.door{border-radius:6px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:14px;text-decoration:none}
+.door.save{background:var(--ink);color:var(--bg)}
+.door.adopt{background:var(--pale);color:var(--ink)}
+.door h2{font-size:clamp(26px,3vw,36px)}
+.door .go{margin-top:auto;padding-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.door:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+.intro{margin-top:14px;color:var(--mute);max-width:46em}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.four div{border-top:2px solid var(--ink);padding-top:14px}
+.four p{margin-top:8px;font-size:15px;color:var(--mute)}
+.sub{margin-top:clamp(36px,5vw,60px)}
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:28px}
+.year i{height:52px;border-radius:3px;background:var(--slate)}
+.year i:nth-child(-n+3){background:var(--red)}
+.key{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px;margin-top:8px;font-size:14px;font-weight:600}
+.bills{margin-top:24px}
+.bill{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 10.5em;gap:6px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
+.bill .bars{display:grid;gap:4px}
+.bill .bars i{display:block;height:11px;border-radius:2px;background:var(--mute)}
+.bill .bars i+i{background:var(--red)}
+.bill .amts{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bill.total{border-top:2px solid var(--ink);font-weight:600}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.doors,.four{grid-template-columns:minmax(0,1fr)}.bill{grid-template-columns:minmax(0,1fr) auto}.bill .bars{grid-column:1/-1;grid-row:2}.year i{height:38px}}
+@media(max-width:900px){.research{grid-template-columns:repeat(2,minmax(0,1fr))}.calc{grid-template-columns:minmax(0,1fr)}.pkgs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.two,.why,.fit,.close .wrap{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stat,.stat+.stat{padding:18px 0;border-right:0;border-bottom:1px solid var(--rule)}nav .links{display:none}}
+@media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:52px minmax(0,1fr)}.step svg{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){.tok{display:none}}
+h1,h2,h3,.logo+*{letter-spacing:0}
+h1,h2,h3{font-family:"Source Serif 4","Songti SC","Noto Serif SC","Source Han Serif SC","SimSun",serif;line-height:1.3;letter-spacing:0}
+h3{line-height:1.4}
+body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.75}
+.lang{font-size:15px;font-weight:600;padding:10px 4px;text-underline-offset:4px}
+@media(max-width:600px){nav{flex-wrap:nowrap;gap:12px}nav .btn{padding:0 14px;font-size:15px;white-space:nowrap}.lang{white-space:nowrap}.bill.total>span:nth-child(2){grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#e3120b"/></svg>KnowTrail</a>
+  <div class="links"><a href="#savings">帮你省钱</a><a href="#case">我们自己的账单</a><a href="#consulting">AI 落地咨询</a><a href="#price">咨询价格</a><a href="#fit">适合谁</a></div>
+  <a class="lang" href="../" lang="en" hreflang="en">English</a>
+  <a class="btn" href="#call">预约通话</a>
+</nav>
+
+<header class="band" id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>多花的钱砍掉，剩下的活交给 AI</h1>
+      <div>
+        <p class="lede">KnowTrail 为中小企业做两件事：<b>找出并砍掉账单里多花的钱</b>，<b>教你的团队用 AI agent 完成实际工作</b>。先做哪一件都可以，全程线上。</p>
+        <div class="cta"><a class="btn" href="#call">预约 30 分钟通话</a></div>
+      </div>
+    </div>
+    <div class="doors">
+      <a class="door save" href="#savings"><h2>帮你省钱</h2><p>我们逐项核对你的账单、订阅和供应商合同，不用的砍掉，多收的纠正。</p><p><b>先付 $1,500，全额抵扣。我们只收前 3 个月省下的钱。</b></p><span class="go">看看怎么省</span></a>
+      <a class="door adopt" href="#consulting"><h2>AI 落地咨询</h2><p>我们先把你公司的做事方法写清楚，再让每个人用 Claude Code、Codex 这类 agent 完成自己的实际工作。</p><p><b>固定价格，$1,500 起，一次做一个部门。</b></p><span class="go">看看怎么做</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="band panel" id="savings">
+  <div class="wrap">
+    <h2>帮你省钱：我们的费用从省下的钱里出</h2>
+    <p class="intro">软件、订阅、电话和网络、水电、垃圾清运、保险、供应商合同，小钱会越积越多，而很少有老板有时间拿着合同一笔一笔去核对。</p>
+    <div class="four">
+      <div><h3>1. 交账单</h3><p>上传账单、订阅和供应商合同。我们从不索要你的密码。</p></div>
+      <div><h3>2. 费用体检</h3><p>收费 $1,500。我们列出你每月付多少、哪些可以砍、哪些收得比合同高。起始金额由你签字确认。</p></div>
+      <div><h3>3. 砍掉和纠正</h3><p>每项改动都先经你同意，再取消不用的服务、调低过大的套餐、追讨多收的费用。</p></div>
+      <div><h3>4. 计算省了多少</h3><p>每月一页对账单，拿新账单和起始金额对比。只算你自己的账单和发票上看得到的数字。</p></div>
+    </div>
+    <div class="sub">
+      <h3>前 3 个月省下的钱是我们的费用，之后全部归你</h3>
+      <p class="intro">$1,500 费用体检会抵扣这笔费用。<b style="color:var(--ink)">如果前 3 个月省下的总额不到 $1,500，差额退给你。</b></p>
+      <div class="year" role="img" aria-label="十二个月：前三个月省下的钱是 KnowTrail 的费用，后九个月归客户。"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="key"><span>我们的费用</span><span>归你，以后每个月也归你</span></div>
+      <div class="calc">
+        <div class="inputs">
+          <label for="s-month">每月省下的金额（$）<input id="s-month" type="number" min="0" value="1106"></label>
+          <p style="font-size:14px;color:var(--mute)">示例是 AI 在我们自己公司账单里找到的金额，明细见下方。填一个低于 500 的数，可以看到退款。这里假设每个月省的一样多。</p>
+        </div>
+        <div class="result" aria-live="polite">
+          <div>头 12 个月你留下</div>
+          <div class="big" id="s-keep"></div>
+          <div class="row"><span>我们的费用：3 个月省下的钱</span><b id="s-fee"></b></div>
+          <div class="row"><span>已付的费用体检</span><b>−$1,500</b></div>
+          <div class="row"><span id="s-label">还需付给我们</span><b id="s-left"></b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="case">
+  <div class="wrap">
+    <h2>先拿自己的账单动手：七项费用，每月从 $1,953 降到 $847</h2>
+    <p class="intro">Marbella Lane 是我们自己的公司，费用已经人工查过很多遍，AI 仍然找出每月约 $1,106 可以砍掉。</p>
+    <div class="bills" id="bills"></div>
+    <p class="src">按月计算，已取整；年付费用除以 12。灰色是之前，红色是之后。数据来自公司账单记录，2026 年 12 月。电话费是预计的新账单金额；数据分析工具在通知期满后，2027 年 2 月停止收费。</p>
+  </div>
+</section>
+
+<section class="band panel" id="consulting">
+  <div class="wrap">
+    <h2>AI 落地咨询：从问 AI 问题，到让 AI 干活</h2>
+    <p class="intro">多数团队把 AI 当搜索框用。我们先把公司的做事方法整理成记录，再教每个人在这个基础上用 agent 工作。不需要买软件。</p>
+    <div class="loopbox" style="background:var(--pale);margin-top:12px">
+      <div class="fig" id="loop" role="img" aria-label="各部门每天写工作记录，汇入公司知识库；AI agent 使用知识库完成工作，再交回各部门。"><svg></svg></div>
+      <p class="cap" style="padding-left:0">每天的工作都留下记录，记录汇成一个知识库，agent 和团队都用它来工作，如此循环。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="wrap">
+    <h2>钱都在往 AI 里投，多数企业却还没用上</h2>
+    <div class="stats">
+      <div class="stat"><div class="n">~$650B</div><p>美国四家最大的科技公司预计 2026 年的资本支出，主要由 AI 推动。</p></div>
+      <div class="stat"><div class="n">1/4</div><p>在最近一个两周的调查期内，美国约四分之一的企业在工作中用过 AI（24.6%）。1 到 4 人的小企业是 23.2%。</p></div>
+      <div class="stat"><div class="n">6%</div><p>的受访者表示，公司利润有 5% 或以上来自 AI，而且影响显著。只有 37% 表示 AI 对利润有任何影响。</p></div>
+    </div>
+    <p class="src">来源：美国人口普查局《企业趋势与展望调查》，调查期 2026 年 11 月 2–15 日；麦肯锡《2026 年 AI 现状》，2026 年 5–6 月，1,719 名受访者；支出金额：彭博社，2026 年 2 月。</p>
+  </div>
+</section>
+
+<section class="band panel" id="how">
+  <div class="wrap two">
+    <div>
+      <h2>三步，和你的员工一起做</h2>
+      <p style="margin-top:14px;color:var(--mute)">多数企业不需要请工程师驻场。他们需要的是把公司怎么运转写清楚，再让自己的团队用 agent 工作。</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="8" width="40" height="50" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><rect x="16" y="16" width="22" height="4" fill="var(--slate)"/><rect x="16" y="26" width="28" height="3" fill="var(--rule)"/><rect x="16" y="33" width="24" height="3" fill="var(--rule)"/><rect x="16" y="40" width="28" height="3" fill="var(--rule)"/><rect x="50" y="14" width="6" height="10" fill="var(--red)"/><rect x="50" y="28" width="6" height="10" fill="var(--slate)"/></svg>
+        <h3>建公司知识库</h3>
+        <p>一个部门一个部门来：每个团队做什么、工作记录、规则、实际流程，写到人和 agent 都能用。</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="3" fill="var(--ink)"/><path d="M14 24l7 5-7 5" fill="none" stroke="var(--red)" stroke-width="3"/><rect x="25" y="32" width="14" height="3" fill="var(--bg)"/><rect x="22" y="52" width="20" height="4" fill="var(--ink)"/></svg>
+        <h3>让每个员工都用上 agent</h3>
+        <p>我们为每个人装好 Claude Code 或 Codex，看他们现在怎么做事，当天就改，用他们自己的工作来培训。</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10a22 22 0 1 1-20 13" fill="none" stroke="var(--slate)" stroke-width="4" stroke-dasharray="6 4"/><path d="M6 18l6 6 7-5" fill="none" stroke="var(--slate)" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="var(--red)"/></svg>
+        <h3>形成循环</h3>
+        <p>每天的工作都记下来，回到知识库，公司和 agent 每周都比上周更懂业务。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="included">
+  <div class="wrap">
+    <h2>你会得到什么</h2>
+    <div class="grid4">
+      <div class="item"><h3>写清楚的公司</h3><p>每个部门都有知识库，放在一处，归你所有。</p></div>
+      <div class="item"><h3>人人有 agent</h3><p>为每位员工装好 Claude Code 或 Codex，并放入本部门的资料。</p></div>
+      <div class="item"><h3>用真实工作培训</h3><p>培训内容就是团队的实际工作，全程录像，新员工也能跟着学。</p></div>
+      <div class="item"><h3>每日记录</h3><p>一个简单的习惯和设置，把今天的工作变成明天能用的知识。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="worth">
+  <div class="wrap">
+    <h2>咨询只收一个固定价，省出来的工时都归你</h2>
+    <p style="margin-top:14px;color:var(--mute);max-width:46em">把数字换成你公司的情况。下面的例子是一个 10 人团队做 30 天部门试点。</p>
+    <div class="calc">
+      <div class="inputs">
+        <label for="c-people">会使用 agent 的员工人数<input id="c-people" type="number" min="1" value="10"></label>
+        <label for="c-hours">每人每周花在重复工作上的小时数<input id="c-hours" type="number" min="0" value="15"></label>
+        <label for="c-share">其中由 agent 接手的比例（%）<input id="c-share" type="number" min="0" max="100" value="40"></label>
+        <label for="c-cost">员工每小时成本，含管理费用（$）<input id="c-cost" type="number" min="0" value="40"></label>
+        <label for="c-fee">我们的固定价（$）<input id="c-fee" type="number" min="0" value="7500"></label>
+      </div>
+      <div class="result" aria-live="polite">
+        <div>团队每年省出的小时数</div>
+        <div class="big" id="r-hours"></div>
+        <div class="row"><span>这些工时每年的价值</span><b id="r-value"></b></div>
+        <div class="row"><span>我们的固定价</span><b id="r-fee"></b></div>
+        <div class="row"><span>回本时间</span><b id="r-pay"></b></div>
+        <p class="note">这是估算，按每年工作 48 周计算。AI 体检会先测出你的真实数字，你再决定要不要做试点。</p>
+      </div>
+    </div>
+    <h3 style="margin-top:44px">对真实员工的研究结果（当时的 AI 工具比现在的 agent 简单）</h3>
+    <div class="research">
+      <div class="item"><div class="n">+14%</div><p>5,179 名客服使用 AI 助手后，每小时解决的问题数增加；新员工增加 34%。</p><p class="s">Brynjolfsson, Li and Raymond, "Generative AI at Work", Quarterly Journal of Economics, 2025.</p></div>
+      <div class="item"><div class="n">40%</div><p>写报告、邮件等专业写作任务所用的时间减少，质量评分更高。</p><p class="s">Noy and Zhang, Science, 2023.</p></div>
+      <div class="item"><div class="n">25%</div><p>758 名咨询顾问做日常商业任务时速度更快，完成的任务多 12%。</p><p class="s">Dell'Acqua et al., Harvard Business School and BCG, 2023.</p></div>
+      <div class="item"><div class="n">56%</div><p>使用 AI 编程助手，完成一项编程任务的用时减少。</p><p class="s">Peng et al., GitHub Copilot experiment, 2023.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="fit">
+  <div class="wrap">
+    <h2>适合谁</h2>
+    <p style="margin-top:14px;color:var(--mute);max-width:46em">只要有账单要查，就适合省钱服务。有团队、有重复工作的中小企业，都适合 AI 落地咨询，例如：</p>
+    <div class="grid4">
+      <div class="item"><h3>专业服务</h3><p>律所、保险、设计、咨询：客户邮件、文件准备、资料查找、进度报告。</p></div>
+      <div class="item"><h3>服务行业</h3><p>诊所、工程、清洁、维修：排班、报价、跟进、工单记录。</p></div>
+      <div class="item"><h3>店铺和品牌</h3><p>零售、电商、餐饮：商品上架、供应商订单、客户回复、每周数据。</p></div>
+      <div class="item"><h3>代理和 B2B</h3><p>营销、人力、物流、批发：提案、调研、报表、多个系统之间的数据录入。</p></div>
+    </div>
+    <div class="fit">
+      <div><h3>适合</h3><ul>
+        <li>觉得自己多花了钱，但没时间逐张查账单的老板</li>
+        <li>用 AI 还停留在聊天提问的企业</li>
+        <li>被重复工作压住的团队：邮件、报告、排班、数据录入</li>
+        <li>希望由自己的员工掌握新做法的负责人</li>
+      </ul></div>
+      <div class="no"><h3>我们不做</h3><ul>
+        <li>卖软件给你</li>
+        <li>长期工程外包或工程师驻场</li>
+        <li>讲 AI 未来的幻灯片</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="price">
+  <div class="wrap">
+    <h2>AI 落地咨询：固定价格</h2>
+    <p class="intro">先做 AI 体检，再拿一个部门试点，最后推广到全公司。省钱服务单独收费，<a href="#savings">从省下的钱里出</a>。</p>
+    <div class="pkgs">
+      <div class="pkg">
+        <h3>AI 体检</h3>
+        <div class="when">2 周</div>
+        <div class="amt">$1,500</div>
+        <p>我们在线上和你的两个团队见面，看现在怎么做事，测出重复工作的时间花在哪里。</p>
+        <ul>
+          <li>我们看过的每个岗位，重复工作各花多少时间</li>
+          <li>最值得用 AI 做的三件事</li>
+          <li>一份固定价格的试点方案</li>
+        </ul>
+        <p class="note">如果接着做试点，全额抵扣。</p>
+      </div>
+      <div class="pkg main">
+        <h3>30 天部门试点</h3>
+        <div class="when">30 天，一个部门</div>
+        <div class="amt">$7,500</div>
+        <p>我们写清楚一个部门怎么做事，把它变成 agent 技能，让部门里每个人都用 agent 完成实际工作。</p>
+        <ul>
+          <li>该部门的知识库</li>
+          <li>根据你们的工作做出 3 到 5 个 agent 技能</li>
+          <li>为每个人安装 Claude Code 或 Codex 并培训，全程录像</li>
+          <li>第 30 天测出前后工时对比</li>
+        </ul>
+      </div>
+      <div class="pkg">
+        <h3>每月支持</h3>
+        <div class="when">按月</div>
+        <div class="amt">$2,000<span> / 月</span></div>
+        <p>每月带一个新部门上手，并随着业务变化维护技能和知识库。</p>
+        <ul>
+          <li>每月新增一个部门</li>
+          <li>每周跟进团队使用 agent 的情况</li>
+          <li>每月一页工时报告</li>
+          <li>含 6 小时；超出部分每小时 $450</li>
+        </ul>
+        <p class="note">随时可以停。</p>
+      </div>
+    </div>
+    <p class="terms">不用买软件，没有长期合同。开工前书面确认工作范围和价格。</p>
+    <div class="why">
+      <h2>我们自己也经营企业，不是软件商</h2>
+      <div>
+        <p>我们自己经营企业，这两件事都先在自己公司做：砍自己的账单、建知识库，并要求每个岗位用 AI agent 工作。</p>
+        <p>我们教的都来自这些实践，包括犯过的错。你的行业不必和我们一样，这套做法照样能用。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band close" id="call">
+  <div class="wrap">
+    <div>
+      <h2>看看该从哪里开始</h2>
+      <p style="margin-top:12px">30 分钟线上通话，我们看看你的账单和团队的工作方式，直接告诉你：省钱服务、AI 咨询，还是两个都不值得做。</p>
+    </div>
+    <div>
+      <a class="btn" href="mailto:yanan@marbellalane.com?subject=KnowTrail%20%E9%A2%84%E7%BA%A6%E9%80%9A%E8%AF%9D">预约 30 分钟通话</a>
+      <p class="addr">或发邮件到 yanan@marbellalane.com，中英文都可以</p>
+    </div>
+  </div>
+</section>
+
+<footer><span>© 2026 KnowTrail</span><span>为中小企业省钱，帮中小企业用好 AI</span></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const calc=()=>{
+  const v=k=>Math.max(0,parseFloat($(k).value)||0);
+  const hrs=v('c-people')*v('c-hours')*Math.min(v('c-share'),100)/100*48;
+  const value=hrs*v('c-cost');
+  const fee=v('c-fee');
+  const weekly=value/48;
+  $('r-hours').textContent=Math.round(hrs).toLocaleString('en-US');
+  $('r-value').textContent=usd(value);
+  $('r-fee').textContent=usd(fee);
+  $('r-pay').textContent=weekly>0?(Math.ceil(fee/weekly))+' 周':'—';
+};
+['c-people','c-hours','c-share','c-cost','c-fee'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+const save=()=>{
+  const m=Math.max(0,parseFloat($('s-month').value)||0),left=Math.round(m*3)-1500;
+  $('s-keep').textContent=usd(m*9);
+  $('s-fee').textContent=usd(m*3);
+  $('s-label').textContent=left<0?'我们退给你':'还需付给我们';
+  $('s-left').textContent=usd(Math.abs(left));
+};
+$('s-month').addEventListener('input',save);
+save();
+const bills=[['电话线路（AT&amp;T）',799,450],['数据分析工具，已取消',296,0],['网站托管套餐',297,20],['噪音监测设备',435,370],['建站工具，已取消',52,0],['社交会员订阅，已取消',45,0],['网站监控套餐',29,7]];
+const sum=i=>bills.reduce((t,b)=>t+b[i],0);
+$('bills').innerHTML=bills.map(b=>`<div class="bill"><span>${b[0]}</span><div class="bars" aria-hidden="true"><i style="width:${b[1]/8}%"></i><i style="width:${b[2]/8}%"></i></div><span class="amts">${usd(b[1])} → ${usd(b[2])}</span></div>`).join('')+`<div class="bill total"><span>七项合计</span><span>每月少付 ${usd(sum(1)-sum(2))}</span><span class="amts">${usd(sum(1))} → ${usd(sum(2))}</span></div>`;
+}
+</script>
+
+<script>
+{
+const box=document.getElementById('loop');
+const s=box.querySelector('svg');
+const depts=['销售','运营','财务','客服'];
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight,narrow=W<560;
+  const cx=narrow?W/2:W*0.56,cy=H/2;
+  const R=Math.min(narrow?W/2-50:W*0.3,H*0.4);
+  const kb=narrow?56:Math.min(70,R*0.5);
+  let o='';
+  o+=`<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R*0.82}" fill="none" stroke="var(--slate)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" id="trail"/>`;
+  o+=`<path id="lp" d="M ${cx-R} ${cy} a ${R} ${R*0.82} 0 1 0 ${2*R} 0 a ${R} ${R*0.82} 0 1 0 ${-2*R} 0" fill="none"/>`;
+  const cw=narrow?92:120,ch=narrow?40:46;
+  depts.forEach((d,i)=>{
+    const a=-Math.PI/2+i*Math.PI/2;
+    const x=cx+Math.cos(a)*R,y=cy+Math.sin(a)*R*0.82;
+    o+=`<rect x="${x-cw/2+3}" y="${y-ch/2+4}" width="${cw}" height="${ch}" rx="4" fill="var(--rule)"/>`;
+    o+=`<rect x="${x-cw/2}" y="${y-ch/2}" width="${cw}" height="${ch}" rx="4" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/>`;
+    o+=`<rect x="${x-cw/2}" y="${y-ch/2}" width="5" height="${ch}" fill="var(--slate)"/>`;
+    o+=`<text x="${x+3}" y="${y+5}" text-anchor="middle">${d}</text>`;
+    const lx=cx+Math.cos(a+Math.PI/4)*R,ly=cy+Math.sin(a+Math.PI/4)*R*0.82;
+    o+=`<g transform="translate(${lx-9} ${ly-11})"><rect width="18" height="22" rx="2" fill="var(--card)" stroke="var(--slate)" stroke-width="1.5"/><rect x="4" y="6" width="10" height="2" fill="var(--slate)"/><rect x="4" y="11" width="10" height="2" fill="var(--rule)"/><rect x="4" y="16" width="7" height="2" fill="var(--rule)"/></g>`;
+  });
+  o+=`<rect x="${cx-kb+4}" y="${cy-kb*0.72+5}" width="${kb*2}" height="${kb*1.44}" rx="6" fill="var(--rule)"/>`;
+  o+=`<rect x="${cx-kb}" y="${cy-kb*0.72}" width="${kb*2}" height="${kb*1.44}" rx="6" fill="var(--ink)"/>`;
+  for(let i=0;i<4;i++)o+=`<rect x="${cx-kb+10}" y="${cy-kb*0.72+10+i*7}" width="${kb*2-20}" height="3" fill="var(--bg)" opacity="${0.18+i*0.05}"/>`;
+  o+=`<circle cx="${cx+kb-14}" cy="${cy-kb*0.72+14}" r="6" fill="var(--red)"/>`;
+  o+=`<text x="${cx}" y="${cy+kb*0.3}" text-anchor="middle" style="fill:var(--bg);stroke:none;font-size:${narrow?13:15}px">知识库</text>`;
+  depts.forEach((d,i)=>{const a=-Math.PI/2+i*Math.PI/2;const x1=cx+Math.cos(a)*(R-cw/2-3),y1=cy+Math.sin(a)*(R*0.82-ch*0.7);const x2=cx+Math.cos(a)*(kb*1.05),y2=cy+Math.sin(a)*(kb*0.8);o+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--red)" stroke-width="2" stroke-dasharray="4 4"/>`;});
+  if(!narrow){
+    const lx=W*0.04;
+    o+=`<text x="${lx}" y="${H*0.3}">工作记录</text><text class="small" x="${lx}" y="${H*0.3+20}">每天，每个团队</text>`;
+    o+=`<text x="${lx}" y="${H*0.5}" style="fill:var(--red)">Agents</text><text class="small" x="${lx}" y="${H*0.5+20}">Claude Code, Codex</text>`;
+    o+=`<text x="${lx}" y="${H*0.7}">完成的工作</text><text class="small" x="${lx}" y="${H*0.7+20}">交回团队</text>`;
+  }
+  for(let k=0;k<3;k++)o+=`<circle class="tok" r="6" fill="var(--red)"><animateMotion dur="9s" begin="${-k*3}s" repeatCount="indefinite"><mpath href="#lp"/></animateMotion></circle>`;
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);
+ro.observe(s);
+}
+</script>
+</body>
+</html>
