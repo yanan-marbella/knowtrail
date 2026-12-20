@@ -122,7 +122,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 .sub{margin-top:clamp(36px,5vw,60px)}
 .year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:28px}
 .year i{height:52px;border-radius:3px;background:var(--grey)}
-.year i:nth-child(-n+3){background:var(--green)}
+.year i:nth-child(-n+4){background:var(--green)}
 .key{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px;margin-top:8px;font-size:14px;font-weight:600}
 .bills{margin-top:24px}
 .bill{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 10.5em;gap:6px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
@@ -145,7 +145,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 .pkg.main .note{color:var(--lit)}
 #savings .result .big{color:var(--lit)}
 .year i{background:var(--fill)}
-.year i:nth-child(-n+3){background:var(--grey)}
+.year i:nth-child(-n+4){background:var(--grey)}
 .bill .bars i{background:light-dark(#8f948a,#6d7467)}
 .bill .bars i+i{background:var(--fill)}
 mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
@@ -154,7 +154,19 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 .promise h3{font:600 16px/1.4 Inter,"PingFang SC",system-ui,sans-serif;letter-spacing:0}
 .promise .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:10px 0 12px}
 .promise p{font-size:15px}
-@media(max-width:720px){.promise{grid-template-columns:minmax(0,1fr)}}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.opt{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px)}
+.opt .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:12px 0}
+.opt ul{margin:0;padding:0;list-style:none;font-size:15px}
+.opt li{padding:9px 0;border-top:1px solid var(--rule)}
+.opt .year i{height:34px}
+.year.half i{background:linear-gradient(to top,var(--grey) 50%,var(--fill) 50%)}
+.result .row[hidden]{display:none}
+.cmpw{overflow-x:auto;margin-top:18px}
+.cmp{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--rule)}
+.cmp thead th{border-top:0;color:var(--mute);font-weight:600}
+@media(max-width:720px){.promise,.opts{grid-template-columns:minmax(0,1fr)}}
 h1,h2,h3,.logo+*{letter-spacing:0}
 h1,h2,h3{font-family:"Source Serif 4","Songti SC","Noto Serif SC","Source Han Serif SC","SimSun",serif;line-height:1.3;letter-spacing:0}
 h3{line-height:1.4}
@@ -166,7 +178,7 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
 <body>
 <nav>
   <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#9db36f"/></svg>KnowTrail</a>
-  <div class="links"><a href="#consulting">AI 落地咨询</a><a href="#price">咨询价格</a><a href="#savings">帮你省钱</a><a href="#case">真实例子</a><a href="#fit">适合谁</a></div>
+  <div class="links"><a href="#consulting">AI 落地咨询</a><a href="#price">咨询价格</a><a href="#savings">帮你省钱</a><a href="#case">真实例子</a><a href="#fit">适合谁</a><a href="#referral">推荐计划</a></div>
   <a class="lang" href="../" lang="en" hreflang="en">English</a>
   <a class="btn" href="#call">预约通话</a>
 </nav>
@@ -182,7 +194,7 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
     </div>
     <div class="doors">
       <a class="door adopt" href="#consulting"><h2>AI 落地咨询</h2><p>我们先把你公司的做事方法写清楚，再让每个人用 Claude Code、Codex 这类 agent 完成自己的实际工作。</p><p><b>固定价格，$1,500 起，一次做一个部门。</b></p><span class="go">看看怎么做</span></a>
-      <a class="door save" href="#savings"><h2>帮你省钱</h2><p>我们逐项核对你的账单、订阅和供应商合同，不用的砍掉，多收的纠正。</p><p><b>帮你省下钱，我们才赚钱。</b>费用就是前 3 个月省下的钱。先付 $1,500，一分没省到就全额退给你。</p><span class="go">看看怎么省</span></a>
+      <a class="door save" href="#savings"><h2>帮你省钱</h2><p>我们逐项核对你的账单、订阅和供应商合同，不用的砍掉，多收的纠正。</p><p><b>帮你省下钱，我们才赚钱。</b>付法你来选：先付 $1,500（可退），费用从前 4 个月省下的钱里出；或者先不付钱，省下的一人一半，分 12 个月。</p><span class="go">看看怎么省</span></a>
     </div>
   </div>
 </header>
@@ -213,7 +225,7 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
 <section class="band panel" id="how">
   <div class="wrap two">
     <div>
-      <h2>三步，和你的员工一起做</h2>
+      <h2>五步，和你的员工一起做</h2>
       <p style="margin-top:14px;color:var(--mute)">多数企业不需要请工程师驻场。他们需要的是把公司怎么运转写清楚，再让自己的团队用 agent 工作。</p>
     </div>
     <div class="steps">
@@ -223,14 +235,24 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
         <p>一个部门一个部门来：每个团队做什么、工作记录、规则、实际流程，写到人和 agent 都能用。</p>
       </div>
       <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 18h28v28H18" fill="none" stroke="var(--grey)" stroke-width="3"/><rect x="6" y="10" width="18" height="16" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><rect x="38" y="24" width="18" height="16" rx="3" fill="var(--green)"/><rect x="6" y="38" width="18" height="16" rx="3" fill="var(--ink)"/></svg>
+        <h3>用 AI 建立工作流</h3>
+        <p>把知识库里重复的工作做成 AI 工作流：哪些由 agent 做，哪些由人检查，谁来批准。</p>
+      </div>
+      <div class="step">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="3" fill="var(--ink)"/><path d="M14 24l7 5-7 5" fill="none" stroke="var(--lit)" stroke-width="3"/><rect x="25" y="32" width="14" height="3" fill="var(--bg)"/><rect x="22" y="52" width="20" height="4" fill="var(--ink)"/></svg>
         <h3>让每个员工都用上 agent</h3>
         <p>我们为每个人装好 Claude Code 或 Codex，看他们现在怎么做事，当天就改，用他们自己的工作来培训。</p>
       </div>
       <div class="step">
         <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10a22 22 0 1 1-20 13" fill="none" stroke="var(--grey)" stroke-width="4" stroke-dasharray="6 4"/><path d="M6 18l6 6 7-5" fill="none" stroke="var(--grey)" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="var(--green)"/></svg>
-        <h3>形成循环</h3>
-        <p>每天的工作都记下来，回到知识库，公司和 agent 每周都比上周更懂业务。</p>
+        <h3>形成每天的循环</h3>
+        <p>agent 做重复的工作，员工检查、改正，结果记下来。每个工作日都这样转一遍。</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 36v18h48V36" fill="none" stroke="var(--ink)" stroke-width="3"/><rect x="16" y="44" width="32" height="4" fill="var(--grey)"/><path d="M32 8v26M23 26l9 9 9-9" fill="none" stroke="var(--green)" stroke-width="4"/></svg>
+        <h3>新知识回到知识库</h3>
+        <p>好的做法、改正过的错误、新定的规则，都写回知识库，第二天的工作就从更完整的记录开始。</p>
       </div>
     </div>
   </div>
@@ -338,33 +360,47 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
     <h2>帮你省钱：省下来了，我们才赚钱</h2>
     <p class="intro">软件、订阅、电话和网络、水电、垃圾清运、保险、供应商合同，小钱会越积越多，而很少有老板有时间拿着合同一笔一笔去核对。</p>
     <div class="promise">
-      <div><h3>一分没省到</h3><div class="amt">你付 $0</div><p>先付的 $1,500 全额退给你。</p></div>
-      <div><h3>每月省下 $300</h3><div class="amt">你付 $900</div><p>也就是 3 个月省下的钱，另外 $600 退给你。</p></div>
-      <div><h3>每月省下 $1,000</h3><div class="amt">你付 $3,000</div><p>也就是 3 个月省下的钱，先付的 $1,500 算在里面。第 4 个月起，省下的全归你。</p></div>
+      <div><h3>一分没省到</h3><div class="amt">你付 $0</div><p>方案 A：先付的 $1,500 全额退给你。方案 B：什么都不用付。</p></div>
+      <div><h3>每月省下 $300</h3><div class="amt">你付 $1,200 或 $1,800</div><p>方案 A：4 个月省下的钱，共 $1,200，另外 $300 退给你。方案 B：每月付 $150，付 12 个月，共 $1,800。</p></div>
+      <div><h3>每月省下 $1,000</h3><div class="amt">你付 $4,000 或 $6,000</div><p>方案 A：4 个月省下的钱，共 $4,000，先付的 $1,500 算在里面。方案 B：每月付 $500，付 12 个月，共 $6,000。</p></div>
     </div>
-    <p class="src">例子假设每个月省的一样多。前 3 个月算完后，再算要退多少。</p>
+    <p class="src">例子假设每个月省的一样多，也没有从供应商追回多收款。这种情况下，方案 A 总共付得少；方案 B 付得多一些，因为一开始不用掏钱。</p>
     <div class="four">
       <div><h3>1. 交账单</h3><p>上传账单、订阅和供应商合同。我们从不索要你的密码。</p></div>
-      <div><h3>2. 费用体检</h3><p>先付 $1,500。我们列出你每月付多少、哪些可以砍、哪些收得比合同高。起始金额由你签字确认。</p></div>
+      <div><h3>2. 费用体检</h3><p>先选方案 A 或 B。我们列出你每月付多少、哪些可以砍、哪些收得比合同高。起始金额由你签字确认。</p></div>
       <div><h3>3. 砍掉和纠正</h3><p>每项改动都先经你同意，再取消不用的服务、调低过大的套餐、追讨多收的费用。</p></div>
-      <div><h3>4. 计算省了多少</h3><p>每月一页对账单，拿新账单和起始金额对比。只算你自己的账单和发票上看得到的数字。</p></div>
+      <div><h3>4. 计算省了多少</h3><p>每月一页对账单，拿新账单和起始金额对比。只算你自己的账单和发票上看得到的数字；追回的钱，到你银行账户才算。</p></div>
     </div>
     <div class="sub">
-      <h3>前 3 个月省下的钱是我们的费用，之后全部归你</h3>
-      <p class="intro">$1,500 费用体检会抵扣这笔费用。<b style="color:var(--ink)">如果前 3 个月省下的总额不到 $1,500，差额退给你。</b></p>
-      <div class="year" role="img" aria-label="十二个月：前三个月省下的钱是 KnowTrail 的费用，后九个月归客户。"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="key"><span>我们的费用</span><span>归你，以后每个月也归你</span></div>
+      <h3>两种付法，开工前由你选</h3>
+      <div class="opts">
+        <div class="opt"><h3>方案 A：先付，总共付得少</h3><div class="amt">先付 $1,500</div><ul><li>费用是前 4 个月省下的钱，先付的 $1,500 算在里面。</li><li>我们的费用合计不到 $1,500，差额退给你。</li><li>第 5 个月起，每月省下的全部归你。</li></ul><div class="year" role="img" aria-label="方案 A，十二个月：前四个月省下的钱是 KnowTrail 的费用，后八个月归客户。"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="opt"><h3>方案 B：不用先付，省下的一人一半</h3><div class="amt">先付 $0</div><ul><li>费用是 12 个月里省下的钱的一半，另一半从第一个月起就归你。</li><li>一分没省到，就一分不用付。</li><li>第 13 个月起，每月省下的全部归你。</li></ul><div class="year half" role="img" aria-label="方案 B，十二个月：每个月省下的钱都是一人一半。"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+      <p class="src">每一格是一个月省下的钱。灰色是我们的费用，绿色归你。</p>
+      <p class="intro split"><b style="color:var(--ink)">追回多收的钱，两个方案都是一人一半。</b>只算收费期内供应商退到你账上的钱：方案 A 是 4 个月，方案 B 是 12 个月。比如追回 $2,000，你留 $1,000。</p>
+      <h3 style="margin-top:44px">和同行比</h3>
+      <p class="intro">按省下的钱收费，是这一行的常见做法。差别在于要分多久。</p>
+      <div class="cmpw"><table class="cmp"><thead><tr><th>每月省下 $1,000</th><th>怎么收费</th><th>费用合计</th><th>三年你留下</th></tr></thead><tbody><tr><th>KnowTrail 方案 A</th><td>前 4 个月省下的钱</td><td>$4,000</td><td>$32,000</td></tr><tr><th>KnowTrail 方案 B</th><td>一半，收 12 个月</td><td>$6,000</td><td>$30,000</td></tr><tr><th>一家全国性大公司</th><td>一半，收 36 个月</td><td>$18,000</td><td>$18,000</td></tr></tbody></table></div>
+      <p class="src">大公司的条款来自它 2025 年 3 月的合作方提案。每份合同可能不同，其他同行的条款也不一样。表里假设三年里每个月省的一样多，也没有追回款。</p>
       <div class="calc">
         <div class="inputs">
           <label for="s-month">每月省下的金额（$）<input id="s-month" type="number" min="0" value="1106"></label>
-          <p style="font-size:14px;color:var(--mute)">示例是 AI 在一家小企业的账单里找到的金额，明细见下方。填一个低于 500 的数，可以看到退款。这里假设每个月省的一样多。</p>
+          <label for="s-back">从供应商一次性追回的钱（$）<input id="s-back" type="number" min="0" value="0"></label>
+          <p style="font-size:14px;color:var(--mute)">示例是 AI 在一家小企业的账单里找到的金额，明细见下方。填一个低于 375 的数，可以看到方案 A 怎么退。这里假设每个月省的一样多。</p>
         </div>
         <div class="result" aria-live="polite">
-          <div>头 12 个月你留下</div>
+          <div>方案 A：头 12 个月你留下</div>
           <div class="big" id="s-keep"></div>
-          <div class="row"><span>我们的费用：3 个月省下的钱</span><b id="s-fee"></b></div>
-          <div class="row"><span>已付的费用体检</span><b>−$1,500</b></div>
-          <div class="row"><span id="s-label">还需付给我们</span><b id="s-left"></b></div>
+          <div class="row"><span>方案 A：现在付</span><b>$1,500</b></div>
+          <div class="row"><span id="s-label">方案 A：之后还需付</span><b id="s-left"></b></div>
+          <div class="row"><span>方案 A：我们的费用合计</span><b id="s-fee"></b></div>
+          <div style="margin-top:26px">方案 B：头 12 个月你留下</div>
+          <div class="big" id="s-keepb"></div>
+          <div class="row"><span>方案 B：现在付</span><b>$0</b></div>
+          <div class="row"><span>方案 B：每月付，付 12 个月</span><b id="s-b"></b></div>
+          <div class="row" id="s-hrow"><span>方案 B：另加追回款的一半</span><b id="s-half"></b></div>
+          <div class="row"><span>方案 B：我们的费用合计</span><b id="s-feeb"></b></div>
         </div>
       </div>
     </div>
@@ -406,6 +442,19 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
   </div>
 </section>
 
+<section class="band" id="referral">
+  <div class="wrap">
+    <h2>推荐计划：认识用得上的企业吗？</h2>
+    <p class="intro" style="margin-top:14px;color:var(--mute);max-width:44em">介绍给我们。对方成为付费客户后，我们付你推荐费。只要你认识做生意的人，都可以合作。</p>
+    <div class="grid4" style="grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))">
+      <div class="item"><h3>和谁合作</h3><p>记账公司、IT 公司、生意买卖中介、商业顾问、商会、播客和视频博主，以及认识其他老板的老板。</p></div>
+      <div class="item"><h3>怎么合作</h3><p>你负责介绍，我们负责沟通和做事。第一次推荐之前，先把条件写清楚。</p></div>
+      <div class="item"><h3>公开透明</h3><p>你要告诉对方，推荐成功你会收到推荐费。有些持牌行业限制收推荐费，请先确认自己行业的规定。</p></div>
+    </div>
+    <div class="cta"><a class="btn" href="mailto:yaniknowtrail@gmail.com?subject=KnowTrail%20%E6%8E%A8%E8%8D%90%E8%AE%A1%E5%88%92">联系我，了解推荐计划</a></div>
+  </div>
+</section>
+
 <section class="band close" id="call">
   <div class="wrap">
     <div>
@@ -439,13 +488,18 @@ const calc=()=>{
 ['c-people','c-hours','c-share','c-cost','c-fee'].forEach(id=>$(id).addEventListener('input',calc));
 calc();
 const save=()=>{
-  const m=Math.max(0,parseFloat($('s-month').value)||0),left=Math.round(m*3)-1500;
-  $('s-keep').textContent=usd(m*9);
-  $('s-fee').textContent=usd(m*3);
-  $('s-label').textContent=left<0?'我们退给你':'还需付给我们';
+  const m=Math.max(0,parseFloat($('s-month').value)||0),r=Math.max(0,parseFloat($('s-back').value)||0),left=Math.round(m*4+r/2)-1500;
+  $('s-keep').textContent=usd(m*8+r/2);
+  $('s-keepb').textContent=usd(m*6+r/2);
+  $('s-feeb').textContent=usd(m*6+r/2);
+  $('s-fee').textContent=usd(m*4+r/2);
+  $('s-b').textContent=usd(m/2);
+  $('s-hrow').hidden=!r;
+  $('s-half').textContent=usd(r/2);
+  $('s-label').textContent=left<0?'方案 A：我们退给你':'方案 A：之后还需付';
   $('s-left').textContent=usd(Math.abs(left));
 };
-$('s-month').addEventListener('input',save);
+['s-month','s-back'].forEach(id=>$(id).addEventListener('input',save));
 save();
 const bills=[['电话线路（AT&amp;T）',799,450],['数据分析工具，已取消',296,0],['网站托管套餐',297,20],['噪音监测设备',435,370],['建站工具，已取消',52,0],['社交会员订阅，已取消',45,0],['网站监控套餐',29,7]];
 const sum=i=>bills.reduce((t,b)=>t+b[i],0);
