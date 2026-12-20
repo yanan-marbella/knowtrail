@@ -14,13 +14,11 @@
 <meta property="og:description" content="KnowTrail 帮企业找出并砍掉账单里多花的钱，再教团队用 AI agent 完成实际工作。全程线上，面向中小企业。">
 <meta property="og:url" content="https://knowtrail.ai/zh/">
 <meta property="og:locale" content="zh_CN">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%232e6f8e' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%23e3120b'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%231e3a5f' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%231f6b4f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4a5560,#a9b6bf);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#6fb2d1);--pale:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd9de,#2a3a44);--card:light-dark(#ffffff,#132027)}
-:root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#ffffff;--ink:#17211c;--mute:#525d57;--green:#1f6b4f;--navy:#1e3a5f;--gold:#f4cb5c;--pale:#faf7ef;--rule:#ddd8c9;--card:#ffffff}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -38,9 +36,9 @@ nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:14px max
 nav .links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
 nav .links a{text-decoration:none;color:var(--mute);padding:10px 0}
 nav .links a:hover{color:var(--ink)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--green);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px}
 .btn:hover{filter:brightness(1.08)}
-.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 .btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
 .hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
 .hero .lede{font-size:18px;color:var(--mute);max-width:36em}
@@ -56,7 +54,7 @@ nav .links a:hover{color:var(--ink)}
 .stat{padding:22px 24px 8px 0;border-right:1px solid var(--rule)}
 .stat+.stat{padding-left:24px}
 .stat:last-child{border-right:0}
-.stat .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;color:var(--red);white-space:nowrap}
+.stat .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;color:var(--green);white-space:nowrap}
 .stat p{margin-top:10px;max-width:24em}
 .src{margin-top:18px;font-size:13px;color:var(--mute)}
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 56px;align-items:start}
@@ -73,7 +71,7 @@ nav .links a:hover{color:var(--ink)}
 .fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:28px}
 .fit ul{margin:12px 0 0;padding:0;list-style:none}
 .fit li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative}
-.fit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--slate)}
+.fit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--navy)}
 .fit .no li::before{background:transparent;border:2px solid var(--mute)}
 .pkgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}
 .pkg{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:12px}
@@ -86,51 +84,51 @@ nav .links a:hover{color:var(--ink)}
 .pkg ul{margin:0;padding:0;list-style:none;font-size:15px}
 .pkg li{padding:8px 0;border-top:1px solid var(--rule)}
 .pkg.main li{border-top-color:color-mix(in srgb,var(--bg) 25%,transparent)}
-.pkg .note{margin-top:auto;font-size:14px;font-weight:600;color:var(--red)}
-.pkg.main .note{color:var(--red)}
+.pkg .note{margin-top:auto;font-size:14px;font-weight:600;color:var(--green)}
+.pkg.main .note{color:var(--green)}
 .terms{margin-top:18px;font-size:15px;color:var(--mute)}
 .why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 56px;margin-top:clamp(36px,5vw,56px);align-items:start}
 .why p+p{margin-top:14px}
 .why p{color:var(--mute)}
-.close{background:var(--red);color:#fff}
+.close{background:var(--green);color:#fff}
 .close .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:center}
-.close .btn{background:#fff;color:#b00d07}
+.close .btn{background:#fff;color:var(--green)}
 .close .addr{margin-top:10px;font-size:15px;opacity:.9}
 footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
 .calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;margin-top:28px;align-items:start}
 .inputs{display:grid;gap:14px}
 .inputs label{display:grid;grid-template-columns:minmax(0,1fr) 7.5em;gap:12px;align-items:center;font-size:15px}
 .inputs input{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 10px;border:1.5px solid var(--rule);border-radius:4px;background:var(--card);color:var(--ink);text-align:right;width:100%}
-.inputs input:focus-visible{outline:3px solid var(--slate);outline-offset:1px}
+.inputs input:focus-visible{outline:3px solid var(--navy);outline-offset:1px}
 .result{background:var(--ink);color:var(--bg);border-radius:6px;padding:clamp(22px,3vw,36px)}
 .result .big{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;white-space:nowrap}
 .result .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);font-size:15px}
 .result .row b{white-space:nowrap}
 .result .note{margin-top:12px;font-size:13px;opacity:.8}
 .research{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
-.research .item .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:40px;line-height:1;color:var(--red);margin-bottom:8px;white-space:nowrap}
+.research .item .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:40px;line-height:1;color:var(--green);margin-bottom:8px;white-space:nowrap}
 .research .item .s{margin-top:10px;font-size:13px;color:var(--mute)}
 .doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,40px)}
 .door{border-radius:6px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:14px;text-decoration:none}
-.door.save{background:var(--ink);color:var(--bg)}
-.door.adopt{background:var(--pale);color:var(--ink)}
+.door.save{background:var(--green);color:#fff}
+.door.adopt{background:var(--navy);color:#fff}
 .door h2{font-size:clamp(26px,3vw,36px)}
 .door .go{margin-top:auto;padding-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
-.door:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+.door:focus-visible{outline:3px solid var(--navy);outline-offset:3px}
 .intro{margin-top:14px;color:var(--mute);max-width:46em}
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
 .four div{border-top:2px solid var(--ink);padding-top:14px}
 .four p{margin-top:8px;font-size:15px;color:var(--mute)}
 .sub{margin-top:clamp(36px,5vw,60px)}
 .year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:28px}
-.year i{height:52px;border-radius:3px;background:var(--slate)}
-.year i:nth-child(-n+3){background:var(--red)}
+.year i{height:52px;border-radius:3px;background:var(--navy)}
+.year i:nth-child(-n+3){background:var(--green)}
 .key{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px;margin-top:8px;font-size:14px;font-weight:600}
 .bills{margin-top:24px}
 .bill{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 10.5em;gap:6px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
 .bill .bars{display:grid;gap:4px}
 .bill .bars i{display:block;height:11px;border-radius:2px;background:var(--mute)}
-.bill .bars i+i{background:var(--red)}
+.bill .bars i+i{background:var(--green)}
 .bill .amts{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
 .bill.total{border-top:2px solid var(--ink);font-weight:600}
 @media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -140,6 +138,23 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 @media(max-width:720px){.two,.why,.fit,.close .wrap{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stat,.stat+.stat{padding:18px 0;border-right:0;border-bottom:1px solid var(--rule)}nav .links{display:none}}
 @media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:52px minmax(0,1fr)}.step svg{width:48px;height:48px}}
 @media(prefers-reduced-motion:reduce){.tok{display:none}}
+h1,h2,h3{color:var(--green)}
+#consulting h2,#why h2,#how h2,#how h3,#included h2,#included h3,#worth h2,#worth h3,#price h2,#price h3{color:var(--navy)}
+.door h2,.close h2,.pkg.main h3{color:#fff!important}
+.stat .n,.research .item .n,.pkg .amt,.pkg .note{color:var(--navy)}
+.pkg.main{background:var(--navy);border-color:var(--navy)}
+.pkg.main .amt{color:#fff}
+#savings .result{background:var(--green)}
+#savings .result .big{color:var(--gold)}
+#worth .result{background:var(--navy)}
+#price a{color:var(--green)}
+.year i:nth-child(-n+3){background:var(--navy)}
+.year i{background:var(--green)}
+.key span:first-child{color:var(--navy)}
+.key span:last-child{color:var(--green)}
+.bill .bars i{background:#b9bdb6}
+.bill .bars i+i{background:var(--green)}
+mark{background:var(--gold);color:var(--ink);padding:3px 10px;border-radius:4px}
 h1,h2,h3,.logo+*{letter-spacing:0}
 h1,h2,h3{font-family:"Source Serif 4","Songti SC","Noto Serif SC","Source Han Serif SC","SimSun",serif;line-height:1.3;letter-spacing:0}
 h3{line-height:1.4}
@@ -150,7 +165,7 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
 </head>
 <body>
 <nav>
-  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#e3120b"/></svg>KnowTrail</a>
+  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#1f6b4f"/></svg>KnowTrail</a>
   <div class="links"><a href="#savings">帮你省钱</a><a href="#case">我们自己的账单</a><a href="#consulting">AI 落地咨询</a><a href="#price">咨询价格</a><a href="#fit">适合谁</a></div>
   <a class="lang" href="../" lang="en" hreflang="en">English</a>
   <a class="btn" href="#call">预约通话</a>
@@ -209,7 +224,7 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
     <h2>先拿自己的账单动手：七项费用，每月从 $1,953 降到 $847</h2>
     <p class="intro">Marbella Lane 是我们自己的公司，费用已经人工查过很多遍，AI 仍然找出每月约 $1,106 可以砍掉。</p>
     <div class="bills" id="bills"></div>
-    <p class="src">按月计算，已取整；年付费用除以 12。灰色是之前，红色是之后。数据来自公司账单记录，2026 年 12 月。电话费是预计的新账单金额；数据分析工具在通知期满后，2027 年 2 月停止收费。</p>
+    <p class="src">按月计算，已取整；年付费用除以 12。灰色是之前，绿色是之后。数据来自公司账单记录，2026 年 12 月。电话费是预计的新账单金额；数据分析工具在通知期满后，2027 年 2 月停止收费。</p>
   </div>
 </section>
 
@@ -244,17 +259,17 @@ body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,
     </div>
     <div class="steps">
       <div class="step">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="8" width="40" height="50" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><rect x="16" y="16" width="22" height="4" fill="var(--slate)"/><rect x="16" y="26" width="28" height="3" fill="var(--rule)"/><rect x="16" y="33" width="24" height="3" fill="var(--rule)"/><rect x="16" y="40" width="28" height="3" fill="var(--rule)"/><rect x="50" y="14" width="6" height="10" fill="var(--red)"/><rect x="50" y="28" width="6" height="10" fill="var(--slate)"/></svg>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="8" width="40" height="50" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><rect x="16" y="16" width="22" height="4" fill="var(--navy)"/><rect x="16" y="26" width="28" height="3" fill="var(--rule)"/><rect x="16" y="33" width="24" height="3" fill="var(--rule)"/><rect x="16" y="40" width="28" height="3" fill="var(--rule)"/><rect x="50" y="14" width="6" height="10" fill="var(--green)"/><rect x="50" y="28" width="6" height="10" fill="var(--navy)"/></svg>
         <h3>建公司知识库</h3>
         <p>一个部门一个部门来：每个团队做什么、工作记录、规则、实际流程，写到人和 agent 都能用。</p>
       </div>
       <div class="step">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="3" fill="var(--ink)"/><path d="M14 24l7 5-7 5" fill="none" stroke="var(--red)" stroke-width="3"/><rect x="25" y="32" width="14" height="3" fill="var(--bg)"/><rect x="22" y="52" width="20" height="4" fill="var(--ink)"/></svg>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="3" fill="var(--navy)"/><path d="M14 24l7 5-7 5" fill="none" stroke="#7fd6ae" stroke-width="3"/><rect x="25" y="32" width="14" height="3" fill="var(--bg)"/><rect x="22" y="52" width="20" height="4" fill="var(--navy)"/></svg>
         <h3>让每个员工都用上 agent</h3>
         <p>我们为每个人装好 Claude Code 或 Codex，看他们现在怎么做事，当天就改，用他们自己的工作来培训。</p>
       </div>
       <div class="step">
-        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10a22 22 0 1 1-20 13" fill="none" stroke="var(--slate)" stroke-width="4" stroke-dasharray="6 4"/><path d="M6 18l6 6 7-5" fill="none" stroke="var(--slate)" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="var(--red)"/></svg>
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10a22 22 0 1 1-20 13" fill="none" stroke="var(--navy)" stroke-width="4" stroke-dasharray="6 4"/><path d="M6 18l6 6 7-5" fill="none" stroke="var(--navy)" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="var(--green)"/></svg>
         <h3>形成循环</h3>
         <p>每天的工作都记下来，回到知识库，公司和 agent 每周都比上周更懂业务。</p>
       </div>
@@ -428,7 +443,7 @@ $('s-month').addEventListener('input',save);
 save();
 const bills=[['电话线路（AT&amp;T）',799,450],['数据分析工具，已取消',296,0],['网站托管套餐',297,20],['噪音监测设备',435,370],['建站工具，已取消',52,0],['社交会员订阅，已取消',45,0],['网站监控套餐',29,7]];
 const sum=i=>bills.reduce((t,b)=>t+b[i],0);
-$('bills').innerHTML=bills.map(b=>`<div class="bill"><span>${b[0]}</span><div class="bars" aria-hidden="true"><i style="width:${b[1]/8}%"></i><i style="width:${b[2]/8}%"></i></div><span class="amts">${usd(b[1])} → ${usd(b[2])}</span></div>`).join('')+`<div class="bill total"><span>七项合计</span><span>每月少付 ${usd(sum(1)-sum(2))}</span><span class="amts">${usd(sum(1))} → ${usd(sum(2))}</span></div>`;
+$('bills').innerHTML=bills.map(b=>`<div class="bill"><span>${b[0]}</span><div class="bars" aria-hidden="true"><i style="width:${b[1]/8}%"></i><i style="width:${b[2]/8}%"></i></div><span class="amts">${usd(b[1])} → ${usd(b[2])}</span></div>`).join('')+`<div class="bill total"><span>七项合计</span><span><mark>每月少付 ${usd(sum(1)-sum(2))}</mark></span><span class="amts">${usd(sum(1))} → ${usd(sum(2))}</span></div>`;
 }
 </script>
 
@@ -443,7 +458,7 @@ const draw=()=>{
   const R=Math.min(narrow?W/2-50:W*0.3,H*0.4);
   const kb=narrow?56:Math.min(70,R*0.5);
   let o='';
-  o+=`<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R*0.82}" fill="none" stroke="var(--slate)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" id="trail"/>`;
+  o+=`<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R*0.82}" fill="none" stroke="var(--navy)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" id="trail"/>`;
   o+=`<path id="lp" d="M ${cx-R} ${cy} a ${R} ${R*0.82} 0 1 0 ${2*R} 0 a ${R} ${R*0.82} 0 1 0 ${-2*R} 0" fill="none"/>`;
   const cw=narrow?92:120,ch=narrow?40:46;
   depts.forEach((d,i)=>{
@@ -451,24 +466,24 @@ const draw=()=>{
     const x=cx+Math.cos(a)*R,y=cy+Math.sin(a)*R*0.82;
     o+=`<rect x="${x-cw/2+3}" y="${y-ch/2+4}" width="${cw}" height="${ch}" rx="4" fill="var(--rule)"/>`;
     o+=`<rect x="${x-cw/2}" y="${y-ch/2}" width="${cw}" height="${ch}" rx="4" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/>`;
-    o+=`<rect x="${x-cw/2}" y="${y-ch/2}" width="5" height="${ch}" fill="var(--slate)"/>`;
+    o+=`<rect x="${x-cw/2}" y="${y-ch/2}" width="5" height="${ch}" fill="var(--navy)"/>`;
     o+=`<text x="${x+3}" y="${y+5}" text-anchor="middle">${d}</text>`;
     const lx=cx+Math.cos(a+Math.PI/4)*R,ly=cy+Math.sin(a+Math.PI/4)*R*0.82;
-    o+=`<g transform="translate(${lx-9} ${ly-11})"><rect width="18" height="22" rx="2" fill="var(--card)" stroke="var(--slate)" stroke-width="1.5"/><rect x="4" y="6" width="10" height="2" fill="var(--slate)"/><rect x="4" y="11" width="10" height="2" fill="var(--rule)"/><rect x="4" y="16" width="7" height="2" fill="var(--rule)"/></g>`;
+    o+=`<g transform="translate(${lx-9} ${ly-11})"><rect width="18" height="22" rx="2" fill="var(--card)" stroke="var(--navy)" stroke-width="1.5"/><rect x="4" y="6" width="10" height="2" fill="var(--navy)"/><rect x="4" y="11" width="10" height="2" fill="var(--rule)"/><rect x="4" y="16" width="7" height="2" fill="var(--rule)"/></g>`;
   });
   o+=`<rect x="${cx-kb+4}" y="${cy-kb*0.72+5}" width="${kb*2}" height="${kb*1.44}" rx="6" fill="var(--rule)"/>`;
-  o+=`<rect x="${cx-kb}" y="${cy-kb*0.72}" width="${kb*2}" height="${kb*1.44}" rx="6" fill="var(--ink)"/>`;
+  o+=`<rect x="${cx-kb}" y="${cy-kb*0.72}" width="${kb*2}" height="${kb*1.44}" rx="6" fill="var(--navy)"/>`;
   for(let i=0;i<4;i++)o+=`<rect x="${cx-kb+10}" y="${cy-kb*0.72+10+i*7}" width="${kb*2-20}" height="3" fill="var(--bg)" opacity="${0.18+i*0.05}"/>`;
-  o+=`<circle cx="${cx+kb-14}" cy="${cy-kb*0.72+14}" r="6" fill="var(--red)"/>`;
+  o+=`<circle cx="${cx+kb-14}" cy="${cy-kb*0.72+14}" r="6" fill="#7fd6ae"/>`;
   o+=`<text x="${cx}" y="${cy+kb*0.3}" text-anchor="middle" style="fill:var(--bg);stroke:none;font-size:${narrow?13:15}px">知识库</text>`;
-  depts.forEach((d,i)=>{const a=-Math.PI/2+i*Math.PI/2;const x1=cx+Math.cos(a)*(R-cw/2-3),y1=cy+Math.sin(a)*(R*0.82-ch*0.7);const x2=cx+Math.cos(a)*(kb*1.05),y2=cy+Math.sin(a)*(kb*0.8);o+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--red)" stroke-width="2" stroke-dasharray="4 4"/>`;});
+  depts.forEach((d,i)=>{const a=-Math.PI/2+i*Math.PI/2;const x1=cx+Math.cos(a)*(R-cw/2-3),y1=cy+Math.sin(a)*(R*0.82-ch*0.7);const x2=cx+Math.cos(a)*(kb*1.05),y2=cy+Math.sin(a)*(kb*0.8);o+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--green)" stroke-width="2" stroke-dasharray="4 4"/>`;});
   if(!narrow){
     const lx=W*0.04;
     o+=`<text x="${lx}" y="${H*0.3}">工作记录</text><text class="small" x="${lx}" y="${H*0.3+20}">每天，每个团队</text>`;
-    o+=`<text x="${lx}" y="${H*0.5}" style="fill:var(--red)">Agents</text><text class="small" x="${lx}" y="${H*0.5+20}">Claude Code, Codex</text>`;
+    o+=`<text x="${lx}" y="${H*0.5}" style="fill:var(--green)">Agents</text><text class="small" x="${lx}" y="${H*0.5+20}">Claude Code, Codex</text>`;
     o+=`<text x="${lx}" y="${H*0.7}">完成的工作</text><text class="small" x="${lx}" y="${H*0.7+20}">交回团队</text>`;
   }
-  for(let k=0;k<3;k++)o+=`<circle class="tok" r="6" fill="var(--red)"><animateMotion dur="9s" begin="${-k*3}s" repeatCount="indefinite"><mpath href="#lp"/></animateMotion></circle>`;
+  for(let k=0;k<3;k++)o+=`<circle class="tok" r="6" fill="var(--green)"><animateMotion dur="9s" begin="${-k*3}s" repeatCount="indefinite"><mpath href="#lp"/></animateMotion></circle>`;
   s.innerHTML=o;
 };
 const ro=new ResizeObserver(draw);
