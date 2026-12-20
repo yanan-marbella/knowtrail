@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KnowTrail | Cost savings and AI adoption for small business</title>
+<meta name="description" content="KnowTrail finds and removes wasted spending in your bills, and teaches your team to run real work with AI agents. Online, for small and mid-size businesses.">
+<link rel="canonical" href="https://knowtrail.ai/">
+<link rel="alternate" hreflang="en" href="https://knowtrail.ai/">
+<link rel="alternate" hreflang="zh-Hans" href="https://knowtrail.ai/zh/">
+<link rel="alternate" hreflang="x-default" href="https://knowtrail.ai/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="KnowTrail | Cost savings and AI adoption for small business">
+<meta property="og:description" content="KnowTrail finds and removes wasted spending in your bills, and teaches your team to run real work with AI agents. Online, for small and mid-size businesses.">
+<meta property="og:url" content="https://knowtrail.ai/">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%232e6f8e' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%23e3120b'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#10191e);--ink:light-dark(#121212,#eef2f4);--mute:light-dark(#4a5560,#a9b6bf);--red:light-dark(#e3120b,#ff5a4f);--slate:light-dark(#2e6f8e,#6fb2d1);--pale:light-dark(#e3ecf0,#18262e);--rule:light-dark(#cfd9de,#2a3a44);--card:light-dark(#ffffff,#132027)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.2vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
+.logo svg{width:28px;height:28px}
+nav .links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute);padding:10px 0}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.hero .lede{font-size:18px;color:var(--mute);max-width:36em}
+.hero .lede b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.loopbox{margin-top:clamp(24px,3vw,40px);background:var(--pale);border-radius:6px}
+.fig{position:relative;height:clamp(340px,40vw,440px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:600 14px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--pale);stroke-width:4px}
+.fig .small{font-weight:500;font-size:13px;fill:var(--mute)}
+.cap{padding:0 20px 16px;font-size:14px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:28px}
+.stat{padding:22px 24px 8px 0;border-right:1px solid var(--rule)}
+.stat+.stat{padding-left:24px}
+.stat:last-child{border-right:0}
+.stat .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;color:var(--red);white-space:nowrap}
+.stat p{margin-top:10px;max-width:24em}
+.src{margin-top:18px;font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 56px;align-items:start}
+.steps{display:grid;gap:0;counter-reset:s}
+.step{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 20px;padding:22px 0;border-top:1px solid var(--rule)}
+.step:last-child{border-bottom:1px solid var(--rule)}
+.step svg{width:64px;height:64px;grid-row:span 2}
+.step p{color:var(--mute)}
+.panel{background:var(--pale)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:20px}
+.item h3{font-size:18px;margin-bottom:8px}
+.item p{font-size:15px;color:var(--mute)}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:28px}
+.fit ul{margin:12px 0 0;padding:0;list-style:none}
+.fit li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative}
+.fit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--slate)}
+.fit .no li::before{background:transparent;border:2px solid var(--mute)}
+.pkgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}
+.pkg{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:12px}
+.pkg.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pkg .when{font-size:14px;color:var(--mute)}
+.pkg.main .when,.pkg.main p,.pkg.main li{color:color-mix(in srgb,var(--bg) 85%,transparent)}
+.pkg .amt{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(44px,5vw,60px);font-weight:700;line-height:1;white-space:nowrap}
+.pkg .amt span{font-size:.4em;font-weight:600}
+.pkg p{color:var(--mute);font-size:15px}
+.pkg ul{margin:0;padding:0;list-style:none;font-size:15px}
+.pkg li{padding:8px 0;border-top:1px solid var(--rule)}
+.pkg.main li{border-top-color:color-mix(in srgb,var(--bg) 25%,transparent)}
+.pkg .note{margin-top:auto;font-size:14px;font-weight:600;color:var(--red)}
+.pkg.main .note{color:var(--red)}
+.terms{margin-top:18px;font-size:15px;color:var(--mute)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 56px;margin-top:clamp(36px,5vw,56px);align-items:start}
+.why p+p{margin-top:14px}
+.why p{color:var(--mute)}
+.close{background:var(--red);color:#fff}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.close .btn{background:#fff;color:#b00d07}
+.close .addr{margin-top:10px;font-size:15px;opacity:.9}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;margin-top:28px;align-items:start}
+.inputs{display:grid;gap:14px}
+.inputs label{display:grid;grid-template-columns:minmax(0,1fr) 7.5em;gap:12px;align-items:center;font-size:15px}
+.inputs input{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 10px;border:1.5px solid var(--rule);border-radius:4px;background:var(--card);color:var(--ink);text-align:right;width:100%}
+.inputs input:focus-visible{outline:3px solid var(--slate);outline-offset:1px}
+.result{background:var(--ink);color:var(--bg);border-radius:6px;padding:clamp(22px,3vw,36px)}
+.result .big{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;white-space:nowrap}
+.result .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);font-size:15px}
+.result .row b{white-space:nowrap}
+.result .note{margin-top:12px;font-size:13px;opacity:.8}
+.research{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.research .item .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:40px;line-height:1;color:var(--red);margin-bottom:8px;white-space:nowrap}
+.research .item .s{margin-top:10px;font-size:13px;color:var(--mute)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,40px)}
+.door{border-radius:6px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:14px;text-decoration:none}
+.door.save{background:var(--ink);color:var(--bg)}
+.door.adopt{background:var(--pale);color:var(--ink)}
+.door h2{font-size:clamp(26px,3vw,36px)}
+.door .go{margin-top:auto;padding-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.door:focus-visible{outline:3px solid var(--slate);outline-offset:3px}
+.intro{margin-top:14px;color:var(--mute);max-width:46em}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.four div{border-top:2px solid var(--ink);padding-top:14px}
+.four p{margin-top:8px;font-size:15px;color:var(--mute)}
+.sub{margin-top:clamp(36px,5vw,60px)}
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:28px}
+.year i{height:52px;border-radius:3px;background:var(--slate)}
+.year i:nth-child(-n+3){background:var(--red)}
+.key{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px;margin-top:8px;font-size:14px;font-weight:600}
+.bills{margin-top:24px}
+.bill{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 10.5em;gap:6px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
+.bill .bars{display:grid;gap:4px}
+.bill .bars i{display:block;height:11px;border-radius:2px;background:var(--mute)}
+.bill .bars i+i{background:var(--red)}
+.bill .amts{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bill.total{border-top:2px solid var(--ink);font-weight:600}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.doors,.four{grid-template-columns:minmax(0,1fr)}.bill{grid-template-columns:minmax(0,1fr) auto}.bill .bars{grid-column:1/-1;grid-row:2}.year i{height:38px}}
+@media(max-width:900px){.research{grid-template-columns:repeat(2,minmax(0,1fr))}.calc{grid-template-columns:minmax(0,1fr)}.pkgs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.two,.why,.fit,.close .wrap{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stat,.stat+.stat{padding:18px 0;border-right:0;border-bottom:1px solid var(--rule)}nav .links{display:none}}
+@media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:52px minmax(0,1fr)}.step svg{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){.tok{display:none}}
+.lang{font-size:15px;font-weight:600;padding:10px 4px;text-underline-offset:4px}
+@media(max-width:600px){nav{flex-wrap:nowrap;gap:12px}nav .btn{padding:0 14px;font-size:15px;white-space:nowrap}.lang{white-space:nowrap}.bill.total>span:nth-child(2){grid-column:1/-1;grid-row:2}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#e3120b"/></svg>KnowTrail</a>
+  <div class="links"><a href="#savings">Cost savings</a><a href="#case">Our own bills</a><a href="#consulting">AI consulting</a><a href="#price">Consulting prices</a><a href="#fit">Who it's for</a></div>
+  <a class="lang" href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+  <a class="btn" href="#call">Book a call</a>
+</nav>
+
+<header class="band" id="top">
+  <div class="wrap">
+    <div class="hero">
+      <h1>Cut what your business overpays. Put AI to work on the rest.</h1>
+      <div>
+        <p class="lede">KnowTrail does two things for small and mid-size businesses: we <b>find and remove wasted spending</b> in your bills, and we <b>teach your team to run real work with AI agents</b>. Start with either one. Everything happens online.</p>
+        <div class="cta"><a class="btn" href="#call">Book a 30-minute call</a></div>
+      </div>
+    </div>
+    <div class="doors">
+      <a class="door save" href="#savings"><h2>Cost savings</h2><p>We go through every bill, subscription and vendor contract, cut what you don't use, and fix what you're overcharged for.</p><p><b>$1,500 to start, credited in full. Our fee is your first 3 months of savings.</b></p><span class="go">See how the savings work</span></a>
+      <a class="door adopt" href="#consulting"><h2>AI adoption consulting</h2><p>We write down how your company works, then get each person doing their real tasks with agents such as Claude Code and Codex.</p><p><b>Fixed prices, from $1,500. One department at a time.</b></p><span class="go">See how the consulting works</span></a>
+    </div>
+  </div>
+</header>
+
+<section class="band panel" id="savings">
+  <div class="wrap">
+    <h2>Cost savings: our fee comes out of what we save you</h2>
+    <p class="intro">Software, subscriptions, phone and internet, utilities, waste, insurance, vendor contracts. Small charges pile up, and few owners have time to check each one against its contract.</p>
+    <div class="four">
+      <div><h3>Send your bills</h3><p>Upload your bills, subscriptions and vendor contracts. We never ask for your passwords.</p></div>
+      <div><h3>Get the Cost Checkup</h3><p>For $1,500 we list what you pay each month, what to cut, and what is billed above contract. You sign off on that starting number.</p></div>
+      <div><h3>Cut and fix</h3><p>You approve every change first. Then unused services are cancelled, oversized plans come down, and wrong charges are disputed.</p></div>
+      <div><h3>Count the savings</h3><p>A one-page monthly statement compares your new bills with the starting number. We count only what shows on your own bills and invoices.</p></div>
+    </div>
+    <div class="sub">
+      <h3>The first 3 months of savings are our fee. After that, all of it is yours.</h3>
+      <p class="intro">The $1,500 Cost Checkup counts toward that fee. <b style="color:var(--ink)">If your first 3 months of savings come to less than $1,500, we refund the difference.</b></p>
+      <div class="year" role="img" aria-label="Twelve months: the first three months of savings are the KnowTrail fee, the next nine months are kept by the client."><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      <div class="key"><span>Our fee</span><span>Yours, and every month after</span></div>
+      <div class="calc">
+        <div class="inputs">
+          <label for="s-month">Savings found per month ($)<input id="s-month" type="number" min="0" value="1106"></label>
+          <p style="font-size:14px;color:var(--mute)">The example is what AI found in our own company's bills, shown below. Try a number under $500 to see the refund. Assumes the same savings every month.</p>
+        </div>
+        <div class="result" aria-live="polite">
+          <div>You keep in the first 12 months</div>
+          <div class="big" id="s-keep"></div>
+          <div class="row"><span>Our fee: 3 months of savings</span><b id="s-fee"></b></div>
+          <div class="row"><span>Cost Checkup, already paid</span><b>−$1,500</b></div>
+          <div class="row"><span id="s-label">Left to pay us</span><b id="s-left"></b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="case">
+  <div class="wrap">
+    <h2>We started with our own bills: seven of them, from $1,953 to $847 a month</h2>
+    <p class="intro">Marbella Lane is our own company. Its costs had already been reviewed by hand many times. AI still found about $1,106 a month to cut.</p>
+    <div class="bills" id="bills"></div>
+    <p class="src">Monthly amounts, rounded; yearly plans divided by 12. Grey is before, red is after. From company billing records, December 2026. The phone figure is the expected new bill, and the analytics charge stops in February 2027 after its notice period.</p>
+  </div>
+</section>
+
+<section class="band panel" id="consulting">
+  <div class="wrap">
+    <h2>AI adoption consulting: from asking AI questions to having it run the work</h2>
+    <p class="intro">Most teams use AI like a search box. We build the record of how your company works, then teach each person to work with agents on top of it. No software to buy.</p>
+    <div class="loopbox" style="background:var(--pale);margin-top:12px">
+      <div class="fig" id="loop" role="img" aria-label="Departments write daily work logs that flow into one company knowledge base; AI agents use the knowledge base to do work and hand it back to the departments."><svg></svg></div>
+      <p class="cap" style="padding-left:0">Every day's work leaves a record. The records build one knowledge base. The agents and your team both work from it, and the loop repeats.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="why">
+  <div class="wrap">
+    <h2>The money is going into AI. Most businesses are not using it.</h2>
+    <div class="stats">
+      <div class="stat"><div class="n">~$650B</div><p>Capital spending that four of the biggest US tech companies forecast for 2026, driven by AI.</p></div>
+      <div class="stat"><div class="n">1 in 4</div><p>US businesses used AI in any part of their work in a recent two-week period (24.6%). Among the smallest firms, 1 to 4 people, it was 23.2%.</p></div>
+      <div class="stat"><div class="n">6%</div><p>of survey respondents credit AI with 5% or more of their company's profit and call its impact significant. Only 37% report any profit impact.</p></div>
+    </div>
+    <p class="src">Sources: US Census Bureau, Business Trends and Outlook Survey, reference period Nov 2–15, 2026. McKinsey, The State of AI in 2026, survey of 1,719 respondents, May–June 2026. Spending: Bloomberg, February 2026.</p>
+  </div>
+</section>
+
+<section class="band panel" id="how">
+  <div class="wrap two">
+    <div>
+      <h2>Three steps, done with your people</h2>
+      <p style="margin-top:14px;color:var(--mute)">Most businesses don't need an engineer embedded in their company. They need their own team working with agents, on top of a clear record of how the company runs.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="10" y="8" width="40" height="50" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><rect x="16" y="16" width="22" height="4" fill="var(--slate)"/><rect x="16" y="26" width="28" height="3" fill="var(--rule)"/><rect x="16" y="33" width="24" height="3" fill="var(--rule)"/><rect x="16" y="40" width="28" height="3" fill="var(--rule)"/><rect x="50" y="14" width="6" height="10" fill="var(--red)"/><rect x="50" y="28" width="6" height="10" fill="var(--slate)"/></svg>
+        <h3>Build your company knowledge base</h3>
+        <p>Department by department: what each team does, its work logs, its rules, and how the work actually runs, written so both people and agents can use it.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="3" fill="var(--ink)"/><path d="M14 24l7 5-7 5" fill="none" stroke="var(--red)" stroke-width="3"/><rect x="25" y="32" width="14" height="3" fill="var(--bg)"/><rect x="22" y="52" width="20" height="4" fill="var(--ink)"/></svg>
+        <h3>Get every employee working with agents</h3>
+        <p>We set up Claude Code or Codex for each person and train them on their own tasks, by watching how they work today and fixing it the same day.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10a22 22 0 1 1-20 13" fill="none" stroke="var(--slate)" stroke-width="4" stroke-dasharray="6 4"/><path d="M6 18l6 6 7-5" fill="none" stroke="var(--slate)" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="var(--red)"/></svg>
+        <h3>Close the loop</h3>
+        <p>Each day's work is recorded and flows back into the knowledge base, so the company gets smarter every week, and the agents with it.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="included">
+  <div class="wrap">
+    <h2>What you get</h2>
+    <div class="grid4">
+      <div class="item"><h3>A written company</h3><p>A knowledge base for every department, in one place, owned by you.</p></div>
+      <div class="item"><h3>Agents on every desk</h3><p>Claude Code or Codex set up for each employee, with their department's context loaded.</p></div>
+      <div class="item"><h3>Training on real work</h3><p>Sessions built from your team's actual tasks, recorded so new hires can follow.</p></div>
+      <div class="item"><h3>A daily record</h3><p>A simple habit and setup that turns each day's work into knowledge the next day can use.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="worth">
+  <div class="wrap">
+    <h2>Consulting has one fixed price. You keep the hours your team gets back.</h2>
+    <p style="margin-top:14px;color:var(--mute);max-width:46em">Change the numbers to match your business. The example below is a 10-person team on the 30-day department pilot.</p>
+    <div class="calc">
+      <div class="inputs">
+        <label for="c-people">Employees who would work with agents<input id="c-people" type="number" min="1" value="10"></label>
+        <label for="c-hours">Hours per week each spends on repeat work<input id="c-hours" type="number" min="0" value="15"></label>
+        <label for="c-share">Share of that work agents take over (%)<input id="c-share" type="number" min="0" max="100" value="40"></label>
+        <label for="c-cost">Cost of one employee hour, with overhead ($)<input id="c-cost" type="number" min="0" value="40"></label>
+        <label for="c-fee">Our fixed price ($)<input id="c-fee" type="number" min="0" value="7500"></label>
+      </div>
+      <div class="result" aria-live="polite">
+        <div>Hours back for your team, per year</div>
+        <div class="big" id="r-hours"></div>
+        <div class="row"><span>Value of those hours, per year</span><b id="r-value"></b></div>
+        <div class="row"><span>Our fixed price</span><b id="r-fee"></b></div>
+        <div class="row"><span>Price paid back in</span><b id="r-pay"></b></div>
+        <p class="note">An estimate, using 48 working weeks a year. In the AI Checkup we measure your real numbers before you commit to a pilot.</p>
+      </div>
+    </div>
+    <h3 style="margin-top:44px">What studies of real workers found, with simpler AI tools than today's agents</h3>
+    <div class="research">
+      <div class="item"><div class="n">+14%</div><p>Issues resolved per hour by 5,179 customer-support agents using an AI assistant; +34% for newer staff.</p><p class="s">Brynjolfsson, Li and Raymond, "Generative AI at Work", Quarterly Journal of Economics, 2025.</p></div>
+      <div class="item"><div class="n">40%</div><p>Less time on professional writing tasks such as reports and emails, with higher-rated quality.</p><p class="s">Noy and Zhang, Science, 2023.</p></div>
+      <div class="item"><div class="n">25%</div><p>Faster, and 12% more tasks completed, by 758 consultants on everyday business tasks.</p><p class="s">Dell'Acqua et al., Harvard Business School and BCG, 2023.</p></div>
+      <div class="item"><div class="n">56%</div><p>Faster to finish a programming task with an AI coding assistant.</p><p class="s">Peng et al., GitHub Copilot experiment, 2023.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="fit">
+  <div class="wrap">
+    <h2>Who it's for</h2>
+    <p style="margin-top:14px;color:var(--mute);max-width:46em">Cost savings fits any business with bills to check. AI adoption consulting fits any small or mid-size business with a team and repeat work, such as:</p>
+    <div class="grid4">
+      <div class="item"><h3>Professional firms</h3><p>Law, insurance, design, consulting: client emails, document prep, research, status reports.</p></div>
+      <div class="item"><h3>Service businesses</h3><p>Clinics, contractors, cleaning, repair: scheduling, quotes, follow-ups, job records.</p></div>
+      <div class="item"><h3>Shops and brands</h3><p>Retail, e-commerce, restaurants: product listings, supplier orders, customer replies, weekly numbers.</p></div>
+      <div class="item"><h3>Agencies and B2B</h3><p>Marketing, staffing, logistics, wholesale: proposals, research, reporting, data entry across systems.</p></div>
+    </div>
+    <div class="fit">
+      <div><h3>A good fit</h3><ul>
+        <li>Owners who suspect they overpay but have no time to check every bill</li>
+        <li>Businesses where AI use stops at chat questions</li>
+        <li>Teams buried in repeat work: emails, reports, scheduling, data entry</li>
+        <li>Leaders who want their own people to own the new way of working</li>
+      </ul></div>
+      <div class="no"><h3>Not what we do</h3><ul>
+        <li>Selling you software</li>
+        <li>Long engineering retainers or embedded engineers</li>
+        <li>Slide decks about the future of AI</li>
+      </ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="band panel" id="price">
+  <div class="wrap">
+    <h2>AI adoption consulting: fixed prices</h2>
+    <p class="intro">Start with the AI Checkup, then run one department as a pilot before going company-wide. Cost savings is priced separately, <a href="#savings">from what we save you</a>.</p>
+    <div class="pkgs">
+      <div class="pkg">
+        <h3>AI Checkup</h3>
+        <div class="when">2 weeks</div>
+        <div class="amt">$1,500</div>
+        <p>We meet two of your teams online, see how the work runs today, and measure where the repeat hours go.</p>
+        <ul>
+          <li>An hours map for each role we look at</li>
+          <li>Your top three AI opportunities</li>
+          <li>A pilot plan with a fixed price</li>
+        </ul>
+        <p class="note">Fully credited if you go on to the pilot.</p>
+      </div>
+      <div class="pkg main">
+        <h3>30-Day Department Pilot</h3>
+        <div class="when">30 days, one department</div>
+        <div class="amt">$7,500</div>
+        <p>We write down how one department works, turn it into agent skills, and get every person in it doing real tasks with agents.</p>
+        <ul>
+          <li>A knowledge base for the department</li>
+          <li>3 to 5 agent skills built on your work</li>
+          <li>Claude Code or Codex set up and training for each person, recorded</li>
+          <li>Hours before and after, measured on day 30</li>
+        </ul>
+      </div>
+      <div class="pkg">
+        <h3>Monthly Support</h3>
+        <div class="when">Month to month</div>
+        <div class="amt">$2,000<span> / month</span></div>
+        <p>We bring a new department on each month and keep the skills and knowledge base working as your business changes.</p>
+        <ul>
+          <li>One new department a month</li>
+          <li>A weekly check-in on how the team uses agents</li>
+          <li>A one-page hours report each month</li>
+          <li>Includes 6 hours; extra time $450 an hour</li>
+        </ul>
+        <p class="note">Stop any time.</p>
+      </div>
+    </div>
+    <p class="terms">No software to buy and no long-term contract. Scope and price are agreed in writing before work starts.</p>
+    <div class="why">
+      <h2>Built by operators, not a software vendor</h2>
+      <div>
+        <p>We run a business ourselves, and we are doing both in our own company first: cutting our own bills, building a knowledge base, and making work with AI agents a requirement of every role.</p>
+        <p>What we teach comes from that work, including the mistakes we made. Your industry doesn't need to match ours; the way of working carries over.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band close" id="call">
+  <div class="wrap">
+    <div>
+      <h2>Find out where to start</h2>
+      <p style="margin-top:12px">In a 30-minute online call we'll look at your bills and how your team works, and tell you plainly whether cost savings, AI consulting, or neither is worth it for you.</p>
+    </div>
+    <div>
+      <a class="btn" href="mailto:yanan@marbellalane.com?subject=KnowTrail%20call">Book a 30-minute call</a>
+      <p class="addr">Or email yanan@marbellalane.com</p>
+    </div>
+  </div>
+</section>
+
+<footer><span>© 2026 KnowTrail</span><span>Cost savings and AI adoption for small and mid-size businesses</span></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const usd=n=>'$'+Math.round(n).toLocaleString('en-US');
+const calc=()=>{
+  const v=k=>Math.max(0,parseFloat($(k).value)||0);
+  const hrs=v('c-people')*v('c-hours')*Math.min(v('c-share'),100)/100*48;
+  const value=hrs*v('c-cost');
+  const fee=v('c-fee');
+  const weekly=value/48;
+  $('r-hours').textContent=Math.round(hrs).toLocaleString('en-US');
+  $('r-value').textContent=usd(value);
+  $('r-fee').textContent=usd(fee);
+  $('r-pay').textContent=weekly>0?(Math.ceil(fee/weekly))+' weeks':'—';
+};
+['c-people','c-hours','c-share','c-cost','c-fee'].forEach(id=>$(id).addEventListener('input',calc));
+calc();
+const save=()=>{
+  const m=Math.max(0,parseFloat($('s-month').value)||0),left=Math.round(m*3)-1500;
+  $('s-keep').textContent=usd(m*9);
+  $('s-fee').textContent=usd(m*3);
+  $('s-label').textContent=left<0?'We refund you':'Left to pay us';
+  $('s-left').textContent=usd(Math.abs(left));
+};
+$('s-month').addEventListener('input',save);
+save();
+const bills=[['Phone lines (AT&amp;T)',799,450],['Analytics tool, cancelled',296,0],['Website hosting plan',297,20],['Noise-monitoring devices',435,370],['Website builder, cancelled',52,0],['Networking subscription, cancelled',45,0],['Uptime monitoring plan',29,7]];
+const sum=i=>bills.reduce((t,b)=>t+b[i],0);
+$('bills').innerHTML=bills.map(b=>`<div class="bill"><span>${b[0]}</span><div class="bars" aria-hidden="true"><i style="width:${b[1]/8}%"></i><i style="width:${b[2]/8}%"></i></div><span class="amts">${usd(b[1])} → ${usd(b[2])}</span></div>`).join('')+`<div class="bill total"><span>All seven</span><span>${usd(sum(1)-sum(2))} less each month</span><span class="amts">${usd(sum(1))} → ${usd(sum(2))}</span></div>`;
+}
+</script>
+
+<script>
+{
+const box=document.getElementById('loop');
+const s=box.querySelector('svg');
+const depts=['Sales','Operations','Finance','Support'];
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight,narrow=W<560;
+  const cx=narrow?W/2:W*0.56,cy=H/2;
+  const R=Math.min(narrow?W/2-50:W*0.3,H*0.4);
+  const kb=narrow?56:Math.min(70,R*0.5);
+  let o='';
+  o+=`<ellipse cx="${cx}" cy="${cy}" rx="${R}" ry="${R*0.82}" fill="none" stroke="var(--slate)" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" id="trail"/>`;
+  o+=`<path id="lp" d="M ${cx-R} ${cy} a ${R} ${R*0.82} 0 1 0 ${2*R} 0 a ${R} ${R*0.82} 0 1 0 ${-2*R} 0" fill="none"/>`;
+  const cw=narrow?92:120,ch=narrow?40:46;
+  depts.forEach((d,i)=>{
+    const a=-Math.PI/2+i*Math.PI/2;
+    const x=cx+Math.cos(a)*R,y=cy+Math.sin(a)*R*0.82;
+    o+=`<rect x="${x-cw/2+3}" y="${y-ch/2+4}" width="${cw}" height="${ch}" rx="4" fill="var(--rule)"/>`;
+    o+=`<rect x="${x-cw/2}" y="${y-ch/2}" width="${cw}" height="${ch}" rx="4" fill="var(--card)" stroke="var(--ink)" stroke-width="1.5"/>`;
+    o+=`<rect x="${x-cw/2}" y="${y-ch/2}" width="5" height="${ch}" fill="var(--slate)"/>`;
+    o+=`<text x="${x+3}" y="${y+5}" text-anchor="middle">${d}</text>`;
+    const lx=cx+Math.cos(a+Math.PI/4)*R,ly=cy+Math.sin(a+Math.PI/4)*R*0.82;
+    o+=`<g transform="translate(${lx-9} ${ly-11})"><rect width="18" height="22" rx="2" fill="var(--card)" stroke="var(--slate)" stroke-width="1.5"/><rect x="4" y="6" width="10" height="2" fill="var(--slate)"/><rect x="4" y="11" width="10" height="2" fill="var(--rule)"/><rect x="4" y="16" width="7" height="2" fill="var(--rule)"/></g>`;
+  });
+  o+=`<rect x="${cx-kb+4}" y="${cy-kb*0.72+5}" width="${kb*2}" height="${kb*1.44}" rx="6" fill="var(--rule)"/>`;
+  o+=`<rect x="${cx-kb}" y="${cy-kb*0.72}" width="${kb*2}" height="${kb*1.44}" rx="6" fill="var(--ink)"/>`;
+  for(let i=0;i<4;i++)o+=`<rect x="${cx-kb+10}" y="${cy-kb*0.72+10+i*7}" width="${kb*2-20}" height="3" fill="var(--bg)" opacity="${0.18+i*0.05}"/>`;
+  o+=`<circle cx="${cx+kb-14}" cy="${cy-kb*0.72+14}" r="6" fill="var(--red)"/>`;
+  o+=`<text x="${cx}" y="${cy+kb*0.3}" text-anchor="middle" style="fill:var(--bg);stroke:none;font-size:${narrow?13:15}px">Knowledge base</text>`;
+  depts.forEach((d,i)=>{const a=-Math.PI/2+i*Math.PI/2;const x1=cx+Math.cos(a)*(R-cw/2-3),y1=cy+Math.sin(a)*(R*0.82-ch*0.7);const x2=cx+Math.cos(a)*(kb*1.05),y2=cy+Math.sin(a)*(kb*0.8);o+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="var(--red)" stroke-width="2" stroke-dasharray="4 4"/>`;});
+  if(!narrow){
+    const lx=W*0.04;
+    o+=`<text x="${lx}" y="${H*0.3}">Work logs</text><text class="small" x="${lx}" y="${H*0.3+20}">each day, every team</text>`;
+    o+=`<text x="${lx}" y="${H*0.5}" style="fill:var(--red)">Agents</text><text class="small" x="${lx}" y="${H*0.5+20}">Claude Code, Codex</text>`;
+    o+=`<text x="${lx}" y="${H*0.7}">Done work</text><text class="small" x="${lx}" y="${H*0.7+20}">back to the team</text>`;
+  }
+  for(let k=0;k<3;k++)o+=`<circle class="tok" r="6" fill="var(--red)"><animateMotion dur="9s" begin="${-k*3}s" repeatCount="indefinite"><mpath href="#lp"/></animateMotion></circle>`;
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw);
+ro.observe(s);
+}
+</script>
+</body>
+</html>
