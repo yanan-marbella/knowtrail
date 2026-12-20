@@ -122,7 +122,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 .sub{margin-top:clamp(36px,5vw,60px)}
 .year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:28px}
 .year i{height:52px;border-radius:3px;background:var(--grey)}
-.year i:nth-child(-n+3){background:var(--green)}
+.year i:nth-child(-n+4){background:var(--green)}
 .key{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px;margin-top:8px;font-size:14px;font-weight:600}
 .bills{margin-top:24px}
 .bill{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 10.5em;gap:6px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
@@ -145,7 +145,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 .pkg.main .note{color:var(--lit)}
 #savings .result .big{color:var(--lit)}
 .year i{background:var(--fill)}
-.year i:nth-child(-n+3){background:var(--grey)}
+.year i:nth-child(-n+4){background:var(--grey)}
 .bill .bars i{background:light-dark(#8f948a,#6d7467)}
 .bill .bars i+i{background:var(--fill)}
 mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
@@ -154,7 +154,19 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 .promise h3{font:600 16px/1.4 Inter,"PingFang SC",system-ui,sans-serif;letter-spacing:0}
 .promise .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:10px 0 12px}
 .promise p{font-size:15px}
-@media(max-width:720px){.promise{grid-template-columns:minmax(0,1fr)}}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.opt{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px)}
+.opt .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:12px 0}
+.opt ul{margin:0;padding:0;list-style:none;font-size:15px}
+.opt li{padding:9px 0;border-top:1px solid var(--rule)}
+.opt .year i{height:34px}
+.year.half i{background:linear-gradient(to top,var(--grey) 50%,var(--fill) 50%)}
+.result .row[hidden]{display:none}
+.cmpw{overflow-x:auto;margin-top:18px}
+.cmp{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--rule)}
+.cmp thead th{border-top:0;color:var(--mute);font-weight:600}
+@media(max-width:720px){.promise,.opts{grid-template-columns:minmax(0,1fr)}}
 .lang{font-size:15px;font-weight:600;padding:10px 4px;text-underline-offset:4px}
 @media(max-width:600px){nav{flex-wrap:nowrap;gap:12px}nav .btn{padding:0 14px;font-size:15px;white-space:nowrap}.lang{white-space:nowrap}.bill.total>span:nth-child(2){grid-column:1/-1;grid-row:2}}
 </style>
@@ -162,7 +174,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 <body>
 <nav>
   <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#9db36f"/></svg>KnowTrail</a>
-  <div class="links"><a href="#consulting">AI consulting</a><a href="#price">Consulting prices</a><a href="#savings">Cost savings</a><a href="#case">Real example</a><a href="#fit">Who it's for</a></div>
+  <div class="links"><a href="#consulting">AI consulting</a><a href="#price">Consulting prices</a><a href="#savings">Cost savings</a><a href="#case">Real example</a><a href="#fit">Who it's for</a><a href="#referral">Referrals</a></div>
   <a class="lang" href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
   <a class="btn" href="#call">Book a call</a>
 </nav>
@@ -178,7 +190,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
     </div>
     <div class="doors">
       <a class="door adopt" href="#consulting"><h2>AI adoption consulting</h2><p>We write down how your company works, then get each person doing their real tasks with agents such as Claude Code and Codex.</p><p><b>Fixed prices, from $1,500. One department at a time.</b></p><span class="go">See how the consulting works</span></a>
-      <a class="door save" href="#savings"><h2>Cost savings</h2><p>We go through every bill, subscription and vendor contract, cut what you don't use, and fix what you're overcharged for.</p><p><b>We only make money when we save you money.</b> Our fee is your first 3 months of savings. You put down $1,500 to start, and get it all back if we save you nothing.</p><span class="go">See how the savings work</span></a>
+      <a class="door save" href="#savings"><h2>Cost savings</h2><p>We go through every bill, subscription and vendor contract, cut what you don't use, and fix what you're overcharged for.</p><p><b>We only make money when we save you money.</b> Pick how you pay: $1,500 down and refundable, with our fee taken from your first 4 months of savings, or nothing upfront and we split the savings half and half for 12 months.</p><span class="go">See how the savings work</span></a>
     </div>
   </div>
 </header>
@@ -209,7 +221,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 <section class="band panel" id="how">
   <div class="wrap two">
     <div>
-      <h2>Three steps, done with your people</h2>
+      <h2>Five steps, done with your people</h2>
       <p style="margin-top:14px;color:var(--mute)">Most businesses don't need an engineer embedded in their company. They need their own team working with agents, on top of a clear record of how the company runs.</p>
     </div>
     <div class="steps">
@@ -219,14 +231,24 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
         <p>Department by department: what each team does, its work logs, its rules, and how the work actually runs, written so both people and agents can use it.</p>
       </div>
       <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M18 18h28v28H18" fill="none" stroke="var(--grey)" stroke-width="3"/><rect x="6" y="10" width="18" height="16" rx="3" fill="var(--card)" stroke="var(--ink)" stroke-width="2"/><rect x="38" y="24" width="18" height="16" rx="3" fill="var(--green)"/><rect x="6" y="38" width="18" height="16" rx="3" fill="var(--ink)"/></svg>
+        <h3>Build workflows with AI</h3>
+        <p>We turn the repeat work in those records into AI workflows: what the agent does, what a person checks, and who approves.</p>
+      </div>
+      <div class="step">
         <svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="36" rx="3" fill="var(--ink)"/><path d="M14 24l7 5-7 5" fill="none" stroke="var(--lit)" stroke-width="3"/><rect x="25" y="32" width="14" height="3" fill="var(--bg)"/><rect x="22" y="52" width="20" height="4" fill="var(--ink)"/></svg>
         <h3>Get every employee working with agents</h3>
         <p>We set up Claude Code or Codex for each person and train them on their own tasks, by watching how they work today and fixing it the same day.</p>
       </div>
       <div class="step">
         <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M32 10a22 22 0 1 1-20 13" fill="none" stroke="var(--grey)" stroke-width="4" stroke-dasharray="6 4"/><path d="M6 18l6 6 7-5" fill="none" stroke="var(--grey)" stroke-width="3"/><circle cx="32" cy="32" r="8" fill="var(--green)"/></svg>
-        <h3>Close the loop</h3>
-        <p>Each day's work is recorded and flows back into the knowledge base, so the company gets smarter every week, and the agents with it.</p>
+        <h3>Make it a daily loop</h3>
+        <p>Agents do the repeat work, people check it and correct it, and the result is recorded. The same cycle runs every working day.</p>
+      </div>
+      <div class="step">
+        <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 36v18h48V36" fill="none" stroke="var(--ink)" stroke-width="3"/><rect x="16" y="44" width="32" height="4" fill="var(--grey)"/><path d="M32 8v26M23 26l9 9 9-9" fill="none" stroke="var(--green)" stroke-width="4"/></svg>
+        <h3>Put what you learn back into the knowledge base</h3>
+        <p>Good answers, corrections and new rules go back into the knowledge base, so the next day's work starts from a better record.</p>
       </div>
     </div>
   </div>
@@ -334,33 +356,47 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
     <h2>Cost savings: we only make money when we save you money</h2>
     <p class="intro">Software, subscriptions, phone and internet, utilities, waste, insurance, vendor contracts. Small charges pile up, and few owners have time to check each one against its contract.</p>
     <div class="promise">
-      <div><h3>We save you nothing</h3><div class="amt">You pay $0</div><p>Your $1,500 comes back in full.</p></div>
-      <div><h3>We save you $300 a month</h3><div class="amt">You pay $900</div><p>That is 3 months of savings. We refund the other $600.</p></div>
-      <div><h3>We save you $1,000 a month</h3><div class="amt">You pay $3,000</div><p>That is 3 months of savings, and your $1,500 counts toward it. From month 4, all of it is yours.</p></div>
+      <div><h3>We save you nothing</h3><div class="amt">You pay $0</div><p>Option A: your $1,500 comes back in full. Option B: there is nothing to pay.</p></div>
+      <div><h3>We save you $300 a month</h3><div class="amt">You pay $1,200 or $1,800</div><p>Option A: $1,200, which is 4 months of savings, and we refund the other $300. Option B: $1,800, paid as $150 a month for 12 months.</p></div>
+      <div><h3>We save you $1,000 a month</h3><div class="amt">You pay $4,000 or $6,000</div><p>Option A: $4,000, which is 4 months of savings, and your $1,500 counts toward it. Option B: $6,000, paid as $500 a month for 12 months.</p></div>
     </div>
-    <p class="src">Examples assume the same savings every month. Any refund is worked out once the first 3 months are counted.</p>
+    <p class="src">Examples assume the same savings every month and no money won back from vendors. On those terms option A costs less in total. Option B costs more because you pay nothing upfront.</p>
     <div class="four">
       <div><h3>Send your bills</h3><p>Upload your bills, subscriptions and vendor contracts. We never ask for your passwords.</p></div>
-      <div><h3>Get the Cost Checkup</h3><p>You put down $1,500. We list what you pay each month, what to cut, and what is billed above contract. You sign off on that starting number.</p></div>
+      <div><h3>Get the Cost Checkup</h3><p>Choose option A or B first. We list what you pay each month, what to cut, and what is billed above contract. You sign off on that starting number.</p></div>
       <div><h3>Cut and fix</h3><p>You approve every change first. Then unused services are cancelled, oversized plans come down, and wrong charges are disputed.</p></div>
-      <div><h3>Count the savings</h3><p>A one-page monthly statement compares your new bills with the starting number. We count only what shows on your own bills and invoices.</p></div>
+      <div><h3>Count the savings</h3><p>A one-page monthly statement compares your new bills with the starting number. We count only what shows on your own bills and invoices, and money won back only once it reaches your bank.</p></div>
     </div>
     <div class="sub">
-      <h3>The first 3 months of savings are our fee. After that, all of it is yours.</h3>
-      <p class="intro">The $1,500 Cost Checkup counts toward that fee. <b style="color:var(--ink)">If your first 3 months of savings come to less than $1,500, we refund the difference.</b></p>
-      <div class="year" role="img" aria-label="Twelve months: the first three months of savings are the KnowTrail fee, the next nine months are kept by the client."><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <div class="key"><span>Our fee</span><span>Yours, and every month after</span></div>
+      <h3>Two ways to pay. You choose before we start.</h3>
+      <div class="opts">
+        <div class="opt"><h3>Option A: pay first, pay less in total</h3><div class="amt">$1,500 upfront</div><ul><li>Our fee is the first 4 months of savings, and your $1,500 counts toward it.</li><li>If our total fee comes to less than $1,500, we refund the difference.</li><li>From month 5, all the monthly savings are yours.</li></ul><div class="year" role="img" aria-label="Option A, twelve months: the first four months of savings are the KnowTrail fee, the next eight are kept by the client."><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="opt"><h3>Option B: nothing upfront, split the savings</h3><div class="amt">$0 upfront</div><ul><li>Our fee is half of the savings for 12 months. You keep the other half from the first month.</li><li>If we save you nothing, you pay nothing.</li><li>From month 13, all the monthly savings are yours.</li></ul><div class="year half" role="img" aria-label="Option B, twelve months: savings are split half and half every month."><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div>
+      <p class="src">Each block is one month of savings. Grey is our fee, green is yours.</p>
+      <p class="intro split"><b style="color:var(--ink)">Won back an overcharge? We split it half and half, on either option.</b> This covers money a vendor pays back to you while our fee is running: 4 months on option A, 12 months on option B. On $2,000 back, you keep $1,000.</p>
+      <h3 style="margin-top:44px">How this compares</h3>
+      <p class="intro">Charging a share of savings is normal in this business. The difference is how long you share.</p>
+      <div class="cmpw"><table class="cmp"><thead><tr><th>At $1,000 saved a month</th><th>What you pay</th><th>Total fee</th><th>You keep over 3 years</th></tr></thead><tbody><tr><th>KnowTrail, option A</th><td>First 4 months of savings</td><td>$4,000</td><td>$32,000</td></tr><tr><th>KnowTrail, option B</th><td>Half, for 12 months</td><td>$6,000</td><td>$30,000</td></tr><tr><th>A large national firm</th><td>Half, for 36 months</td><td>$18,000</td><td>$18,000</td></tr></tbody></table></div>
+      <p class="src">The large firm's terms are from its own partner proposal, dated March 2025. Contracts vary, and other firms have different terms. The table assumes the same savings every month for 3 years and no money won back.</p>
       <div class="calc">
         <div class="inputs">
           <label for="s-month">Savings found per month ($)<input id="s-month" type="number" min="0" value="1106"></label>
-          <p style="font-size:14px;color:var(--mute)">The example is what AI found in one small business's bills, shown below. Try a number under $500 to see the refund. Assumes the same savings every month.</p>
+          <label for="s-back">One-time money won back from vendors ($)<input id="s-back" type="number" min="0" value="0"></label>
+          <p style="font-size:14px;color:var(--mute)">The example is what AI found in one small business's bills, shown below. Try a number under $375 to see the option A refund. Assumes the same savings every month.</p>
         </div>
         <div class="result" aria-live="polite">
-          <div>You keep in the first 12 months</div>
+          <div>Option A: you keep in the first 12 months</div>
           <div class="big" id="s-keep"></div>
-          <div class="row"><span>Our fee: 3 months of savings</span><b id="s-fee"></b></div>
-          <div class="row"><span>Cost Checkup, already paid</span><b>−$1,500</b></div>
-          <div class="row"><span id="s-label">Left to pay us</span><b id="s-left"></b></div>
+          <div class="row"><span>Option A: pay now</span><b>$1,500</b></div>
+          <div class="row"><span id="s-label">Option A: left to pay later</span><b id="s-left"></b></div>
+          <div class="row"><span>Option A: our total fee</span><b id="s-fee"></b></div>
+          <div style="margin-top:26px">Option B: you keep in the first 12 months</div>
+          <div class="big" id="s-keepb"></div>
+          <div class="row"><span>Option B: pay now</span><b>$0</b></div>
+          <div class="row"><span>Option B: each month, for 12 months</span><b id="s-b"></b></div>
+          <div class="row" id="s-hrow"><span>Option B: plus half of money won back</span><b id="s-half"></b></div>
+          <div class="row"><span>Option B: our total fee</span><b id="s-feeb"></b></div>
         </div>
       </div>
     </div>
@@ -402,6 +438,19 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
   </div>
 </section>
 
+<section class="band" id="referral">
+  <div class="wrap">
+    <h2>Referral program: know a business that could use this?</h2>
+    <p class="intro" style="margin-top:14px;color:var(--mute);max-width:44em">Introduce them to us. If they become a paying client, we pay you a referral fee. We work with anyone who knows business owners.</p>
+    <div class="grid4" style="grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))">
+      <div class="item"><h3>Who we work with</h3><p>Bookkeepers, IT companies, business brokers, consultants, chambers of commerce, podcast and video hosts, and business owners who know other owners.</p></div>
+      <div class="item"><h3>How it works</h3><p>You make the introduction. We do the work and talk with the client. The terms are agreed in writing before your first referral.</p></div>
+      <div class="item"><h3>Open and honest</h3><p>You tell the business that we pay you for the referral. Some licensed professions limit referral fees, so check your own rules first.</p></div>
+    </div>
+    <div class="cta"><a class="btn" href="mailto:yaniknowtrail@gmail.com?subject=KnowTrail%20referral%20program">Ask about the referral program</a></div>
+  </div>
+</section>
+
 <section class="band close" id="call">
   <div class="wrap">
     <div>
@@ -435,13 +484,18 @@ const calc=()=>{
 ['c-people','c-hours','c-share','c-cost','c-fee'].forEach(id=>$(id).addEventListener('input',calc));
 calc();
 const save=()=>{
-  const m=Math.max(0,parseFloat($('s-month').value)||0),left=Math.round(m*3)-1500;
-  $('s-keep').textContent=usd(m*9);
-  $('s-fee').textContent=usd(m*3);
-  $('s-label').textContent=left<0?'We refund you':'Left to pay us';
+  const m=Math.max(0,parseFloat($('s-month').value)||0),r=Math.max(0,parseFloat($('s-back').value)||0),left=Math.round(m*4+r/2)-1500;
+  $('s-keep').textContent=usd(m*8+r/2);
+  $('s-keepb').textContent=usd(m*6+r/2);
+  $('s-feeb').textContent=usd(m*6+r/2);
+  $('s-fee').textContent=usd(m*4+r/2);
+  $('s-b').textContent=usd(m/2);
+  $('s-hrow').hidden=!r;
+  $('s-half').textContent=usd(r/2);
+  $('s-label').textContent=left<0?'Option A: we refund you':'Option A: left to pay later';
   $('s-left').textContent=usd(Math.abs(left));
 };
-$('s-month').addEventListener('input',save);
+['s-month','s-back'].forEach(id=>$(id).addEventListener('input',save));
 save();
 const bills=[['Phone lines (AT&amp;T)',799,450],['Analytics tool, cancelled',296,0],['Website hosting plan',297,20],['Noise-monitoring devices',435,370],['Website builder, cancelled',52,0],['Networking subscription, cancelled',45,0],['Uptime monitoring plan',29,7]];
 const sum=i=>bills.reduce((t,b)=>t+b[i],0);
