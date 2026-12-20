@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>KnowTrail | AI adoption and cost savings for small business</title>
-<meta name="description" content="KnowTrail teaches your team to run real work with AI agents, and finds and removes wasted spending in your bills. Online, for small and mid-size businesses.">
+<meta name="description" content="KnowTrail teaches your team to run real work with AI agents, and cuts wasted spending in your bills. On cost savings, we only make money when we save you money. Online, for small and mid-size businesses.">
 <link rel="canonical" href="https://knowtrail.ai/">
 <link rel="alternate" hreflang="en" href="https://knowtrail.ai/">
 <link rel="alternate" hreflang="zh-Hans" href="https://knowtrail.ai/zh/">
 <link rel="alternate" hreflang="x-default" href="https://knowtrail.ai/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="KnowTrail | AI adoption and cost savings for small business">
-<meta property="og:description" content="KnowTrail teaches your team to run real work with AI agents, and finds and removes wasted spending in your bills. Online, for small and mid-size businesses.">
+<meta property="og:description" content="KnowTrail teaches your team to run real work with AI agents, and cuts wasted spending in your bills. On cost savings, we only make money when we save you money. Online, for small and mid-size businesses.">
 <meta property="og:url" content="https://knowtrail.ai/">
 <meta property="og:locale" content="en_US">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%237a8174' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%239db36f'/%3E%3C/svg%3E">
@@ -149,6 +149,12 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;
 .bill .bars i{background:light-dark(#8f948a,#6d7467)}
 .bill .bars i+i{background:var(--fill)}
 mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
+.promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.promise>div{background:var(--fill);color:var(--on);border-radius:6px;padding:clamp(20px,2.4vw,30px)}
+.promise h3{font:600 16px/1.4 Inter,"PingFang SC",system-ui,sans-serif;letter-spacing:0}
+.promise .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:10px 0 12px}
+.promise p{font-size:15px}
+@media(max-width:720px){.promise{grid-template-columns:minmax(0,1fr)}}
 .lang{font-size:15px;font-weight:600;padding:10px 4px;text-underline-offset:4px}
 @media(max-width:600px){nav{flex-wrap:nowrap;gap:12px}nav .btn{padding:0 14px;font-size:15px;white-space:nowrap}.lang{white-space:nowrap}.bill.total>span:nth-child(2){grid-column:1/-1;grid-row:2}}
 </style>
@@ -172,7 +178,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
     </div>
     <div class="doors">
       <a class="door adopt" href="#consulting"><h2>AI adoption consulting</h2><p>We write down how your company works, then get each person doing their real tasks with agents such as Claude Code and Codex.</p><p><b>Fixed prices, from $1,500. One department at a time.</b></p><span class="go">See how the consulting works</span></a>
-      <a class="door save" href="#savings"><h2>Cost savings</h2><p>We go through every bill, subscription and vendor contract, cut what you don't use, and fix what you're overcharged for.</p><p><b>$1,500 to start, credited in full. Our fee is your first 3 months of savings.</b></p><span class="go">See how the savings work</span></a>
+      <a class="door save" href="#savings"><h2>Cost savings</h2><p>We go through every bill, subscription and vendor contract, cut what you don't use, and fix what you're overcharged for.</p><p><b>We only make money when we save you money.</b> Our fee is your first 3 months of savings. You put down $1,500 to start, and get it all back if we save you nothing.</p><span class="go">See how the savings work</span></a>
     </div>
   </div>
 </header>
@@ -272,7 +278,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 <section class="band" id="price">
   <div class="wrap">
     <h2>AI adoption consulting: fixed prices</h2>
-    <p class="intro">Start with the AI Checkup, then run one department as a pilot before going company-wide. Cost savings is priced separately, <a href="#savings">from what we save you</a>.</p>
+    <p class="intro">Start with the AI Checkup, then run one department as a pilot before going company-wide. Cost savings is priced separately: <a href="#savings">we only make money when we save you money</a>.</p>
     <div class="pkgs">
       <div class="pkg">
         <h3>AI Checkup</h3>
@@ -325,11 +331,17 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 
 <section class="band panel" id="savings">
   <div class="wrap">
-    <h2>Cost savings: our fee comes out of what we save you</h2>
+    <h2>Cost savings: we only make money when we save you money</h2>
     <p class="intro">Software, subscriptions, phone and internet, utilities, waste, insurance, vendor contracts. Small charges pile up, and few owners have time to check each one against its contract.</p>
+    <div class="promise">
+      <div><h3>We save you nothing</h3><div class="amt">You pay $0</div><p>Your $1,500 comes back in full.</p></div>
+      <div><h3>We save you $300 a month</h3><div class="amt">You pay $900</div><p>That is 3 months of savings. We refund the other $600.</p></div>
+      <div><h3>We save you $1,000 a month</h3><div class="amt">You pay $3,000</div><p>That is 3 months of savings, and your $1,500 counts toward it. From month 4, all of it is yours.</p></div>
+    </div>
+    <p class="src">Examples assume the same savings every month. Any refund is worked out once the first 3 months are counted.</p>
     <div class="four">
       <div><h3>Send your bills</h3><p>Upload your bills, subscriptions and vendor contracts. We never ask for your passwords.</p></div>
-      <div><h3>Get the Cost Checkup</h3><p>For $1,500 we list what you pay each month, what to cut, and what is billed above contract. You sign off on that starting number.</p></div>
+      <div><h3>Get the Cost Checkup</h3><p>You put down $1,500. We list what you pay each month, what to cut, and what is billed above contract. You sign off on that starting number.</p></div>
       <div><h3>Cut and fix</h3><p>You approve every change first. Then unused services are cancelled, oversized plans come down, and wrong charges are disputed.</p></div>
       <div><h3>Count the savings</h3><p>A one-page monthly statement compares your new bills with the starting number. We count only what shows on your own bills and invoices.</p></div>
     </div>
@@ -394,7 +406,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
   <div class="wrap">
     <div>
       <h2>Find out where to start</h2>
-      <p style="margin-top:12px">In a 30-minute online call we'll look at how your team works and at your bills, and tell you plainly whether AI consulting, cost savings, or neither is worth it for you.</p>
+      <p style="margin-top:12px">In a 30-minute online call we'll look at how your team works and at your bills, and tell you plainly whether AI consulting, cost savings, or neither is worth it for you. On cost savings, we only make money when we save you money.</p>
     </div>
     <div>
       <a class="btn" href="mailto:yaniknowtrail@gmail.com?subject=KnowTrail%20call">Book a 30-minute call</a>
