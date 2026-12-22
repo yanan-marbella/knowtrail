@@ -174,7 +174,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 <body>
 <nav>
   <a class="logo" href="#top"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#9db36f"/></svg>KnowTrail</a>
-  <div class="links"><a href="#consulting">AI consulting</a><a href="#price">Consulting prices</a><a href="#savings">Cost savings</a><a href="#case">Real example</a><a href="#fit">Who it's for</a><a href="#referral">Referrals</a></div>
+  <div class="links"><a href="#consulting">AI consulting</a><a href="#price">Consulting prices</a><a href="#savings">Cost savings</a><a href="bill-check/">Free bill check</a><a href="#case">Real example</a><a href="#fit">Who it's for</a><a href="#referral">Referrals</a></div>
   <a class="lang" href="zh/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
   <a class="btn" href="#call">Book a call</a>
 </nav>
@@ -357,6 +357,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
       <div><h3>Cut and fix</h3><p>You approve every change first. Then unused services are cancelled, oversized plans come down, and wrong charges are disputed.</p></div>
       <div><h3>Count the savings</h3><p>A one-page monthly statement compares your new bills with the starting number. We count only what shows on your own bills and invoices, and money won back only once it reaches your bank.</p></div>
     </div>
+    <div class="cta"><a class="btn" href="bill-check/">Get a free bill check</a><a class="btn ghost" href="#call">Book a 30-minute call</a></div>
     <div class="sub">
       <h3>Two ways to pay. You choose before we start.</h3>
       <div class="opts">
@@ -373,7 +374,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
         <div class="inputs">
           <label for="s-month">Savings found per month ($)<input id="s-month" type="number" min="0" value="1106"></label>
           <label for="s-back">One-time money won back from vendors ($)<input id="s-back" type="number" min="0" value="0"></label>
-          <p style="font-size:14px;color:var(--mute)">The example is what AI found in one small business's bills, shown below. Assumes the same savings every month.</p>
+          <p style="font-size:14px;color:var(--mute)">The example is what we found in one small business's bills, shown below. Assumes the same savings every month.</p>
         </div>
         <div class="result" aria-live="polite">
           <div>Option A: you keep in the first 12 months</div>
@@ -396,7 +397,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
 <section class="band" id="case">
   <div class="wrap">
     <h2>A real example: one small business, seven bills, about $13,000 a year saved</h2>
-    <p class="intro">This small business had already reviewed its costs by hand many times. AI still found about $13,000 a year to cut, taking seven bills from $1,953 to $847 a month.</p>
+    <p class="intro">This small business had already reviewed its costs by hand many times. We still found about $13,000 a year to cut, taking seven bills from $1,953 to $847 a month.</p>
     <div class="bills" id="bills"></div>
     <p class="src">Monthly amounts, rounded; yearly plans divided by 12. Grey is before, green is after. From the business's billing records, December 2026. The phone figure is the expected new bill, and the analytics charge stops in February 2027 after its notice period.</p>
   </div>
@@ -454,7 +455,7 @@ mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
   </div>
 </section>
 
-<footer><span>© 2026 KnowTrail</span><span>AI adoption and cost savings for small and mid-size businesses</span></footer>
+<footer><span>© 2026 KnowTrail · <a href="privacy/">Privacy</a></span><span>AI adoption and cost savings for small and mid-size businesses</span></footer>
 
 <script>
 {
