@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费账单检查 | KnowTrail</title>
+<meta name="description" content="最多发 10 份最近的账单给 KnowTrail，48 小时内用邮件告诉你能省多少。免费，不用承诺，不要密码。">
+<link rel="canonical" href="https://knowtrail.ai/zh/bill-check/">
+<link rel="alternate" hreflang="en" href="https://knowtrail.ai/bill-check/">
+<link rel="alternate" hreflang="zh-Hans" href="https://knowtrail.ai/zh/bill-check/">
+<link rel="alternate" hreflang="x-default" href="https://knowtrail.ai/bill-check/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="免费账单检查 | KnowTrail">
+<meta property="og:description" content="最多发 10 份最近的账单给 KnowTrail，48 小时内用邮件告诉你能省多少。免费，不用承诺，不要密码。">
+<meta property="og:url" content="https://knowtrail.ai/zh/bill-check/">
+<meta property="og:locale" content="zh_CN">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%237a8174' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%239db36f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131512);--ink:light-dark(#141613,#f0f2ec);--mute:light-dark(#555b50,#a9b0a2);--green:light-dark(#627a3a,#c0cfa0);--lit:light-dark(#c0cfa0,#627a3a);--fill:#bccd98;--on:#1b2012;--grey:light-dark(#7a8174,#8d9586);--pale:light-dark(#f2f4ec,#1c1f1a);--rule:light-dark(#d9ddd1,#343930);--card:light-dark(#ffffff,#181b16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.2vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
+.logo svg{width:28px;height:28px}
+nav .links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute);padding:10px 0}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--green);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--grey);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.hero .lede{font-size:18px;color:var(--mute);max-width:36em}
+.hero .lede b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.loopbox{margin-top:clamp(24px,3vw,40px);background:var(--pale);border-radius:6px}
+.fig{position:relative;height:clamp(340px,40vw,440px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:600 14px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--pale);stroke-width:4px}
+.fig .small{font-weight:500;font-size:13px;fill:var(--mute)}
+.cap{padding:0 20px 16px;font-size:14px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:28px}
+.stat{padding:22px 24px 8px 0;border-right:1px solid var(--rule)}
+.stat+.stat{padding-left:24px}
+.stat:last-child{border-right:0}
+.stat .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;color:var(--green);white-space:nowrap}
+.stat p{margin-top:10px;max-width:24em}
+.src{margin-top:18px;font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 56px;align-items:start}
+.steps{display:grid;gap:0;counter-reset:s}
+.step{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 20px;padding:22px 0;border-top:1px solid var(--rule)}
+.step:last-child{border-bottom:1px solid var(--rule)}
+.step svg{width:64px;height:64px;grid-row:span 2}
+.step p{color:var(--mute)}
+.panel{background:var(--pale)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:20px}
+.item h3{font-size:18px;margin-bottom:8px}
+.item p{font-size:15px;color:var(--mute)}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:28px}
+.fit ul{margin:12px 0 0;padding:0;list-style:none}
+.fit li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative}
+.fit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--grey)}
+.fit .no li::before{background:transparent;border:2px solid var(--mute)}
+.pkgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}
+.pkg{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:12px}
+.pkg.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pkg .when{font-size:14px;color:var(--mute)}
+.pkg.main .when,.pkg.main p,.pkg.main li{color:color-mix(in srgb,var(--bg) 85%,transparent)}
+.pkg .amt{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(44px,5vw,60px);font-weight:700;line-height:1;white-space:nowrap}
+.pkg .amt span{font-size:.4em;font-weight:600}
+.pkg p{color:var(--mute);font-size:15px}
+.pkg ul{margin:0;padding:0;list-style:none;font-size:15px}
+.pkg li{padding:8px 0;border-top:1px solid var(--rule)}
+.pkg.main li{border-top-color:color-mix(in srgb,var(--bg) 25%,transparent)}
+.pkg .note{margin-top:auto;font-size:14px;font-weight:600;color:var(--green)}
+.pkg.main .note{color:var(--green)}
+.terms{margin-top:18px;font-size:15px;color:var(--mute)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 56px;margin-top:clamp(36px,5vw,56px);align-items:start}
+.why p+p{margin-top:14px}
+.why p{color:var(--mute)}
+.close{background:var(--green);color:#fff}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.close .btn{background:#fff;color:var(--green)}
+.close .addr{margin-top:10px;font-size:15px;opacity:.9}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;margin-top:28px;align-items:start}
+.inputs{display:grid;gap:14px}
+.inputs label{display:grid;grid-template-columns:minmax(0,1fr) 7.5em;gap:12px;align-items:center;font-size:15px}
+.inputs input{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 10px;border:1.5px solid var(--rule);border-radius:4px;background:var(--card);color:var(--ink);text-align:right;width:100%}
+.inputs input:focus-visible{outline:3px solid var(--grey);outline-offset:1px}
+.result{background:var(--ink);color:var(--bg);border-radius:6px;padding:clamp(22px,3vw,36px)}
+.result .big{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;white-space:nowrap}
+.result .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);font-size:15px}
+.result .row b{white-space:nowrap}
+.result .note{margin-top:12px;font-size:13px;opacity:.8}
+.research{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.research .item .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:40px;line-height:1;color:var(--green);margin-bottom:8px;white-space:nowrap}
+.research .item .s{margin-top:10px;font-size:13px;color:var(--mute)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,40px)}
+.door{border-radius:6px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:14px;text-decoration:none}
+.door.save{background:var(--pale);color:var(--ink)}
+.door.adopt{background:var(--ink);color:var(--bg)}
+.door h2{font-size:clamp(26px,3vw,36px)}
+.door .go{margin-top:auto;padding-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.door:focus-visible{outline:3px solid var(--grey);outline-offset:3px}
+.intro{margin-top:14px;color:var(--mute);max-width:46em}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.four div{border-top:2px solid var(--ink);padding-top:14px}
+.four p{margin-top:8px;font-size:15px;color:var(--mute)}
+.sub{margin-top:clamp(36px,5vw,60px)}
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:28px}
+.year i{height:52px;border-radius:3px;background:var(--grey)}
+.year i:nth-child(-n+4){background:var(--green)}
+.key{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px;margin-top:8px;font-size:14px;font-weight:600}
+.bills{margin-top:24px}
+.bill{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 10.5em;gap:6px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
+.bill .bars{display:grid;gap:4px}
+.bill .bars i{display:block;height:11px;border-radius:2px;background:var(--mute)}
+.bill .bars i+i{background:var(--green)}
+.bill .amts{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bill.total{border-top:2px solid var(--ink);font-weight:600}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.doors,.four{grid-template-columns:minmax(0,1fr)}.bill{grid-template-columns:minmax(0,1fr) auto}.bill .bars{grid-column:1/-1;grid-row:2}.year i{height:38px}}
+@media(max-width:900px){.research{grid-template-columns:repeat(2,minmax(0,1fr))}.calc{grid-template-columns:minmax(0,1fr)}.pkgs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.two,.why,.fit,.close .wrap{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stat,.stat+.stat{padding:18px 0;border-right:0;border-bottom:1px solid var(--rule)}nav .links{display:none}}
+@media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:52px minmax(0,1fr)}.step svg{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){.tok{display:none}}
+.btn,.close{background:var(--fill);color:var(--on)}
+.close h2{color:var(--on)}
+.close .btn{background:var(--on);color:#fff}
+.close .btn:focus-visible{outline-color:var(--on)}
+.pkg.main .note{color:var(--lit)}
+#savings .result .big{color:var(--lit)}
+.year i{background:var(--fill)}
+.year i:nth-child(-n+4){background:var(--grey)}
+.bill .bars i{background:light-dark(#8f948a,#6d7467)}
+.bill .bars i+i{background:var(--fill)}
+mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
+.promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.promise>div{background:var(--fill);color:var(--on);border-radius:6px;padding:clamp(20px,2.4vw,30px)}
+.promise h3{font:600 16px/1.4 Inter,"PingFang SC",system-ui,sans-serif;letter-spacing:0}
+.promise .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:10px 0 12px}
+.promise p{font-size:15px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.opt{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px)}
+.opt .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:12px 0}
+.opt ul{margin:0;padding:0;list-style:none;font-size:15px}
+.opt li{padding:9px 0;border-top:1px solid var(--rule)}
+.opt .year i{height:34px}
+.year.half i{background:linear-gradient(to top,var(--grey) 50%,var(--fill) 50%)}
+.result .row[hidden]{display:none}
+.cmpw{overflow-x:auto;margin-top:18px}
+.cmp{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--rule)}
+.cmp thead th{border-top:0;color:var(--mute);font-weight:600}
+@media(max-width:720px){.promise,.opts{grid-template-columns:minmax(0,1fr)}}
+.lang{font-size:15px;font-weight:600;padding:10px 4px;text-underline-offset:4px}
+@media(max-width:600px){nav{flex-wrap:nowrap;gap:12px}nav .btn{padding:0 14px;font-size:15px;white-space:nowrap}.lang{white-space:nowrap}.bill.total>span:nth-child(2){grid-column:1/-1;grid-row:2}}
+
+.narrow{max-width:860px}
+.lede2{font-size:18px;color:var(--mute);max-width:40em;margin-top:16px}
+.gets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.gets div{border-top:2px solid var(--ink);padding-top:14px}
+.gets p{margin-top:8px;font-size:15px;color:var(--mute)}
+.formbox{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,3vw,32px);margin-top:24px}
+.formbox iframe{width:100%;border:0;min-height:900px}
+.mailbox{display:grid;gap:12px}
+.mailbox ol{margin:0;padding-left:1.2em;color:var(--mute)}
+.mailbox li{padding:4px 0}
+.privacy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 56px;align-items:start}
+.privacy ul{margin:0;padding:0;list-style:none}
+.privacy li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative;color:var(--mute)}
+.privacy li b{color:var(--ink);font-weight:600}
+.privacy li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--grey)}
+.faq{margin-top:20px}
+.faq details{border-top:1px solid var(--rule);padding:14px 0}
+.faq details:last-child{border-bottom:1px solid var(--rule)}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{margin-top:8px;color:var(--mute)}
+.doc h2{margin-top:36px}
+.doc h2:first-of-type{margin-top:28px}
+.doc p,.doc li{color:var(--mute);max-width:46em}
+.doc p{margin-top:12px}
+.doc ul{margin:12px 0 0;padding-left:1.2em}
+.doc li{padding:3px 0}
+.doc b{color:var(--ink)}
+@media(max-width:720px){.gets,.privacy{grid-template-columns:minmax(0,1fr)}}
+
+h1,h2,h3,.logo+*{letter-spacing:0}
+h1,h2,h3{font-family:"Source Serif 4","Songti SC","Noto Serif SC","Source Han Serif SC","SimSun",serif;line-height:1.3;letter-spacing:0}
+h3{line-height:1.4}
+body{font-family:Inter,"PingFang SC","Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;line-height:1.75}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="../"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#9db36f"/></svg>KnowTrail</a>
+  <div class="links"><a href="#get">你会收到什么</a><a href="#send">发账单</a><a href="#privacy">隐私</a><a href="../../zh/">首页</a></div>
+  <a class="lang" href="../../bill-check/" lang="en" hreflang="en">English</a>
+  <a class="btn" href="#send">发账单</a>
+</nav>
+
+<header class="band" id="top">
+  <div class="wrap narrow">
+    <h1>免费账单检查：发几份账单给我们，48 小时内告诉你能省多少</h1>
+    <p class="lede2">电话、网络、软件订阅、刷卡手续费、水电、垃圾清运、保险。最多发 10 份最近的账单给我们。我们逐行看，对照你的合同和现在的市场价格，用邮件给你一份简短的结果。免费，不用承诺任何事。</p>
+    <div class="cta"><a class="btn" href="#send">发账单</a><a class="btn ghost" href="../../zh/#savings">看看省钱服务怎么做</a></div>
+  </div>
+</header>
+
+<section class="band panel" id="get">
+  <div class="wrap">
+    <h2>你会收到什么</h2>
+    <div class="gets">
+      <div><h3>48 小时内一份简短结果</h3><p>哪些账单偏高、为什么：套餐比实际用的大、不再需要的服务、高于合同价的收费。</p></div>
+      <div><h3>每份账单能省多少</h3><p>每份账单每月大概能降到多少，给一个低和一个高的估计，你一看就知道值不值得花时间。</p></div>
+      <div><h3>实话实说</h3><p>能省的不多，我们就直说。能省的多，我们讲清楚怎么做、你要付多少。</p></div>
+    </div>
+    <p class="terms">检查不会改动任何东西。我们不联系你的供应商、不取消任何服务、不要密码。只有你决定用我们两种付法中的一种往下做，才会有后续；省钱服务是帮你省下钱，我们才赚钱。</p>
+  </div>
+</section>
+
+<section class="band" id="example">
+  <div class="wrap narrow">
+    <h2>检查能查出什么</h2>
+    <p class="lede2">我们帮一家小企业过了 7 项每月固定账单，从每月 $1,953 降到 $847（电话费按预计的新账单算）。查出的问题有：电话套餐太大、网站托管方案远超需要、收费的设备比实际在用的多、不再需要的订阅。<a href="../../zh/#case">看逐项的例子</a>。</p>
+  </div>
+</section>
+
+<section class="band panel" id="send">
+  <div class="wrap narrow">
+    <h2>发账单</h2>
+    <p class="lede2">请发完整的账单，每一页都要，最近一两个月的就行。完整的账号和卡号可以涂掉，检查用不到。</p>
+    <div class="formbox mailbox">
+      <h3>用邮件发账单给我们</h3>
+      <ol>
+        <li>附上 1 到 10 份最近一两个月的账单（PDF 或照片都行，每份完整的所有页）。</li>
+        <li>写上你的姓名、公司名、电话，以及公司在哪个城市。</li>
+        <li>如果手上有供应商合同，也一起附上。</li>
+      </ol>
+      <div><a class="btn" href="mailto:yaniknowtrail@gmail.com?subject=%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8D%95%E6%A3%80%E6%9F%A5">发邮件到 yaniknowtrail@gmail.com</a></div>
+      <p class="src">发送即表示你有权代表这家公司分享这些账单，并同意我们的<a href="../privacy/">隐私说明</a>。</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="privacy">
+  <div class="wrap privacy">
+    <h2>你的账单我们怎么处理</h2>
+    <ul>
+      <li><b>只用于这次检查。</b>账单只用来给你做检查；如果你请我们做省钱服务，也用于这项服务。我们绝不出售，也不用于营销。</li>
+      <li><b>到期删除。</b>你没有成为客户的话，我们在 90 天内删除你的文件。你随时要求，我们会更早删除。</li>
+      <li><b>从不要密码。</b>我们从不索要密码或登录信息。账号和卡号可以涂掉。</li>
+      <li><b>经手的人很少。</b>只有 KnowTrail 团队看你的账单。账单会经过我们用来收表单和邮件的服务商，以及我们用来读文件的软件。</li>
+      <li><b>完整说明。</b>请看我们的<a href="../privacy/">隐私说明</a>。</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band panel" id="faq">
+  <div class="wrap narrow">
+    <h2>常见问题</h2>
+    <div class="faq">
+      <details><summary>真的免费吗？</summary><p>是的。检查不收费，你也不用承诺任何事。</p></details>
+      <details><summary>查出能省钱之后呢？</summary><p>我们先把估算发给你。你要我们去改，就在两种付法里选一种：先付 $1,500，费用从前 4 个月省下的钱里出；或者先不付钱，省下的钱一人一半，分 12 个月。每一项改动都要你先批准。<a href="../../zh/#savings">看详细说明</a>。</p></details>
+      <details><summary>哪些账单值得发？</summary><p>每月或每年固定扣钱的都可以：电话和网络、软件和订阅、刷卡手续费、水电、垃圾清运、保险、设备租赁和服务合同。账单越大、用得越久，通常能查出的越多。</p></details>
+      <details><summary>公司要多大才行？</summary><p>多大都行。只要有每月固定的账单，从一家小店到有好几个地点的公司都适合。</p></details>
+    </div>
+  </div>
+</section>
+
+<footer><span>© 2026 KnowTrail</span><span>帮中小企业用好 AI，也帮中小企业省钱</span></footer>
+</body>
+</html>
