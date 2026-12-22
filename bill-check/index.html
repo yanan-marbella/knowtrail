@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free bill check | KnowTrail</title>
+<meta name="description" content="Send KnowTrail up to 10 recent bills. Within 48 hours we email you what you could save. Free, no obligation, no passwords.">
+<link rel="canonical" href="https://knowtrail.ai/bill-check/">
+<link rel="alternate" hreflang="en" href="https://knowtrail.ai/bill-check/">
+<link rel="alternate" hreflang="zh-Hans" href="https://knowtrail.ai/zh/bill-check/">
+<link rel="alternate" hreflang="x-default" href="https://knowtrail.ai/bill-check/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Free bill check | KnowTrail">
+<meta property="og:description" content="Send KnowTrail up to 10 recent bills. Within 48 hours we email you what you could save. Free, no obligation, no passwords.">
+<meta property="og:url" content="https://knowtrail.ai/bill-check/">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Ccircle cx='14' cy='14' r='12' fill='none' stroke='%237a8174' stroke-width='2.4' stroke-dasharray='4 3.2'/%3E%3Ccircle cx='14' cy='14' r='5' fill='%239db36f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131512);--ink:light-dark(#141613,#f0f2ec);--mute:light-dark(#555b50,#a9b0a2);--green:light-dark(#627a3a,#c0cfa0);--lit:light-dark(#c0cfa0,#627a3a);--fill:#bccd98;--on:#1b2012;--grey:light-dark(#7a8174,#8d9586);--pale:light-dark(#f2f4ec,#1c1f1a);--rule:light-dark(#d9ddd1,#343930);--card:light-dark(#ffffff,#181b16)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Source Serif 4",Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(34px,5.2vw,56px)}
+h2{font-size:clamp(28px,3.6vw,40px)}
+h3{font-size:21px;line-height:1.2}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;padding:14px max(5vw,16px);border-bottom:1px solid var(--rule);position:sticky;top:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);z-index:5}
+.logo{display:flex;align-items:center;gap:10px;font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:22px;text-decoration:none;margin-right:auto}
+.logo svg{width:28px;height:28px}
+nav .links{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+nav .links a{text-decoration:none;color:var(--mute);padding:10px 0}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 20px;border-radius:4px;background:var(--green);color:#fff;font-weight:600;text-decoration:none;border:0;font-size:16px}
+.btn:hover{filter:brightness(1.08)}
+.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--grey);outline-offset:3px}
+.btn.ghost{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px 56px;align-items:end}
+.hero .lede{font-size:18px;color:var(--mute);max-width:36em}
+.hero .lede b{color:var(--ink);font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.loopbox{margin-top:clamp(24px,3vw,40px);background:var(--pale);border-radius:6px}
+.fig{position:relative;height:clamp(340px,40vw,440px)}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:600 14px Inter,system-ui,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--pale);stroke-width:4px}
+.fig .small{font-weight:500;font-size:13px;fill:var(--mute)}
+.cap{padding:0 20px 16px;font-size:14px;color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:28px}
+.stat{padding:22px 24px 8px 0;border-right:1px solid var(--rule)}
+.stat+.stat{padding-left:24px}
+.stat:last-child{border-right:0}
+.stat .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;color:var(--green);white-space:nowrap}
+.stat p{margin-top:10px;max-width:24em}
+.src{margin-top:18px;font-size:13px;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px 56px;align-items:start}
+.steps{display:grid;gap:0;counter-reset:s}
+.step{display:grid;grid-template-columns:72px minmax(0,1fr);gap:4px 20px;padding:22px 0;border-top:1px solid var(--rule)}
+.step:last-child{border-bottom:1px solid var(--rule)}
+.step svg{width:64px;height:64px;grid-row:span 2}
+.step p{color:var(--mute)}
+.panel{background:var(--pale)}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.item{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:20px}
+.item h3{font-size:18px;margin-bottom:8px}
+.item p{font-size:15px;color:var(--mute)}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 56px;margin-top:28px}
+.fit ul{margin:12px 0 0;padding:0;list-style:none}
+.fit li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative}
+.fit li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--grey)}
+.fit .no li::before{background:transparent;border:2px solid var(--mute)}
+.pkgs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px;align-items:stretch}
+.pkg{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px);display:flex;flex-direction:column;gap:12px}
+.pkg.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pkg .when{font-size:14px;color:var(--mute)}
+.pkg.main .when,.pkg.main p,.pkg.main li{color:color-mix(in srgb,var(--bg) 85%,transparent)}
+.pkg .amt{font-family:"Source Serif 4",Georgia,serif;font-size:clamp(44px,5vw,60px);font-weight:700;line-height:1;white-space:nowrap}
+.pkg .amt span{font-size:.4em;font-weight:600}
+.pkg p{color:var(--mute);font-size:15px}
+.pkg ul{margin:0;padding:0;list-style:none;font-size:15px}
+.pkg li{padding:8px 0;border-top:1px solid var(--rule)}
+.pkg.main li{border-top-color:color-mix(in srgb,var(--bg) 25%,transparent)}
+.pkg .note{margin-top:auto;font-size:14px;font-weight:600;color:var(--green)}
+.pkg.main .note{color:var(--green)}
+.terms{margin-top:18px;font-size:15px;color:var(--mute)}
+.why{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 56px;margin-top:clamp(36px,5vw,56px);align-items:start}
+.why p+p{margin-top:14px}
+.why p{color:var(--mute)}
+.close{background:var(--green);color:#fff}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px 48px;align-items:center}
+.close .btn{background:#fff;color:var(--green)}
+.close .addr{margin-top:10px;font-size:15px;opacity:.9}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 48px;margin-top:28px;align-items:start}
+.inputs{display:grid;gap:14px}
+.inputs label{display:grid;grid-template-columns:minmax(0,1fr) 7.5em;gap:12px;align-items:center;font-size:15px}
+.inputs input{font:16px Inter,system-ui,sans-serif;min-height:44px;padding:0 10px;border:1.5px solid var(--rule);border-radius:4px;background:var(--card);color:var(--ink);text-align:right;width:100%}
+.inputs input:focus-visible{outline:3px solid var(--grey);outline-offset:1px}
+.result{background:var(--ink);color:var(--bg);border-radius:6px;padding:clamp(22px,3vw,36px)}
+.result .big{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:clamp(44px,6vw,68px);line-height:1;white-space:nowrap}
+.result .row{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid color-mix(in srgb,var(--bg) 25%,transparent);font-size:15px}
+.result .row b{white-space:nowrap}
+.result .note{margin-top:12px;font-size:13px;opacity:.8}
+.research{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.research .item .n{font-family:"Source Serif 4",Georgia,serif;font-weight:700;font-size:40px;line-height:1;color:var(--green);margin-bottom:8px;white-space:nowrap}
+.research .item .s{margin-top:10px;font-size:13px;color:var(--mute)}
+.doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:clamp(24px,3vw,40px)}
+.door{border-radius:6px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column;gap:14px;text-decoration:none}
+.door.save{background:var(--pale);color:var(--ink)}
+.door.adopt{background:var(--ink);color:var(--bg)}
+.door h2{font-size:clamp(26px,3vw,36px)}
+.door .go{margin-top:auto;padding-top:10px;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.door:focus-visible{outline:3px solid var(--grey);outline-offset:3px}
+.intro{margin-top:14px;color:var(--mute);max-width:46em}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:28px}
+.four div{border-top:2px solid var(--ink);padding-top:14px}
+.four p{margin-top:8px;font-size:15px;color:var(--mute)}
+.sub{margin-top:clamp(36px,5vw,60px)}
+.year{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;margin-top:28px}
+.year i{height:52px;border-radius:3px;background:var(--grey)}
+.year i:nth-child(-n+4){background:var(--green)}
+.key{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px;margin-top:8px;font-size:14px;font-weight:600}
+.bills{margin-top:24px}
+.bill{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 10.5em;gap:6px 20px;align-items:center;padding:12px 0;border-top:1px solid var(--rule)}
+.bill .bars{display:grid;gap:4px}
+.bill .bars i{display:block;height:11px;border-radius:2px;background:var(--mute)}
+.bill .bars i+i{background:var(--green)}
+.bill .amts{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bill.total{border-top:2px solid var(--ink);font-weight:600}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.doors,.four{grid-template-columns:minmax(0,1fr)}.bill{grid-template-columns:minmax(0,1fr) auto}.bill .bars{grid-column:1/-1;grid-row:2}.year i{height:38px}}
+@media(max-width:900px){.research{grid-template-columns:repeat(2,minmax(0,1fr))}.calc{grid-template-columns:minmax(0,1fr)}.pkgs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.two,.why,.fit,.close .wrap{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:minmax(0,1fr)}.stat,.stat+.stat{padding:18px 0;border-right:0;border-bottom:1px solid var(--rule)}nav .links{display:none}}
+@media(max-width:480px){.grid4{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:52px minmax(0,1fr)}.step svg{width:48px;height:48px}}
+@media(prefers-reduced-motion:reduce){.tok{display:none}}
+.btn,.close{background:var(--fill);color:var(--on)}
+.close h2{color:var(--on)}
+.close .btn{background:var(--on);color:#fff}
+.close .btn:focus-visible{outline-color:var(--on)}
+.pkg.main .note{color:var(--lit)}
+#savings .result .big{color:var(--lit)}
+.year i{background:var(--fill)}
+.year i:nth-child(-n+4){background:var(--grey)}
+.bill .bars i{background:light-dark(#8f948a,#6d7467)}
+.bill .bars i+i{background:var(--fill)}
+mark{background:var(--fill);color:var(--on);padding:3px 10px;border-radius:4px}
+.promise{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+.promise>div{background:var(--fill);color:var(--on);border-radius:6px;padding:clamp(20px,2.4vw,30px)}
+.promise h3{font:600 16px/1.4 Inter,"PingFang SC",system-ui,sans-serif;letter-spacing:0}
+.promise .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:10px 0 12px}
+.promise p{font-size:15px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.opt{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,2.4vw,30px)}
+.opt .amt{font-family:"Source Serif 4","Songti SC",Georgia,serif;font-weight:700;font-size:clamp(30px,3.2vw,42px);line-height:1.1;margin:12px 0}
+.opt ul{margin:0;padding:0;list-style:none;font-size:15px}
+.opt li{padding:9px 0;border-top:1px solid var(--rule)}
+.opt .year i{height:34px}
+.year.half i{background:linear-gradient(to top,var(--grey) 50%,var(--fill) 50%)}
+.result .row[hidden]{display:none}
+.cmpw{overflow-x:auto;margin-top:18px}
+.cmp{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}
+.cmp th,.cmp td{text-align:left;vertical-align:top;padding:12px 14px 12px 0;border-top:1px solid var(--rule)}
+.cmp thead th{border-top:0;color:var(--mute);font-weight:600}
+@media(max-width:720px){.promise,.opts{grid-template-columns:minmax(0,1fr)}}
+.lang{font-size:15px;font-weight:600;padding:10px 4px;text-underline-offset:4px}
+@media(max-width:600px){nav{flex-wrap:nowrap;gap:12px}nav .btn{padding:0 14px;font-size:15px;white-space:nowrap}.lang{white-space:nowrap}.bill.total>span:nth-child(2){grid-column:1/-1;grid-row:2}}
+
+.narrow{max-width:860px}
+.lede2{font-size:18px;color:var(--mute);max-width:40em;margin-top:16px}
+.gets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:28px}
+.gets div{border-top:2px solid var(--ink);padding-top:14px}
+.gets p{margin-top:8px;font-size:15px;color:var(--mute)}
+.formbox{background:var(--card);border:1px solid var(--rule);border-radius:6px;padding:clamp(20px,3vw,32px);margin-top:24px}
+.formbox iframe{width:100%;border:0;min-height:900px}
+.mailbox{display:grid;gap:12px}
+.mailbox ol{margin:0;padding-left:1.2em;color:var(--mute)}
+.mailbox li{padding:4px 0}
+.privacy{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:20px 56px;align-items:start}
+.privacy ul{margin:0;padding:0;list-style:none}
+.privacy li{padding:10px 0 10px 30px;border-top:1px solid var(--rule);position:relative;color:var(--mute)}
+.privacy li b{color:var(--ink);font-weight:600}
+.privacy li::before{content:"";position:absolute;left:4px;top:19px;width:12px;height:12px;border-radius:50%;background:var(--grey)}
+.faq{margin-top:20px}
+.faq details{border-top:1px solid var(--rule);padding:14px 0}
+.faq details:last-child{border-bottom:1px solid var(--rule)}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{margin-top:8px;color:var(--mute)}
+.doc h2{margin-top:36px}
+.doc h2:first-of-type{margin-top:28px}
+.doc p,.doc li{color:var(--mute);max-width:46em}
+.doc p{margin-top:12px}
+.doc ul{margin:12px 0 0;padding-left:1.2em}
+.doc li{padding:3px 0}
+.doc b{color:var(--ink)}
+@media(max-width:720px){.gets,.privacy{grid-template-columns:minmax(0,1fr)}}
+
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="../"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-dasharray="4 3.2"/><circle cx="14" cy="14" r="5" fill="#9db36f"/></svg>KnowTrail</a>
+  <div class="links"><a href="#get">What you get</a><a href="#send">Send bills</a><a href="#privacy">Privacy</a><a href="../">Home</a></div>
+  <a class="lang" href="../zh/bill-check/" lang="zh-Hans" hreflang="zh-Hans">中文</a>
+  <a class="btn" href="#send">Send bills</a>
+</nav>
+
+<header class="band" id="top">
+  <div class="wrap narrow">
+    <h1>Free bill check: send us a few bills, and within 48 hours we'll tell you what you could save</h1>
+    <p class="lede2">Phone, internet, software subscriptions, card processing, utilities, waste pickup, insurance. Send us up to 10 recent bills. We read every line, check them against your contracts and current market prices, and email you a short note. It's free, and there's no obligation.</p>
+    <div class="cta"><a class="btn" href="#send">Send your bills</a><a class="btn ghost" href="../#savings">How our savings service works</a></div>
+  </div>
+</header>
+
+<section class="band panel" id="get">
+  <div class="wrap">
+    <h2>What you get back</h2>
+    <div class="gets">
+      <div><h3>A short note within 48 hours</h3><p>Which bills look high, and why: plans bigger than you use, services you no longer need, charges above your contract.</p></div>
+      <div><h3>A savings estimate per bill</h3><p>A low and a high estimate of what each bill could drop to each month, so you can see if it's worth your time.</p></div>
+      <div><h3>A straight answer</h3><p>If there isn't enough to save, we'll say so. If there is, we'll explain how we'd do it and what it would cost you.</p></div>
+    </div>
+    <p class="terms">The check changes nothing. We don't call your vendors, cancel anything or ask for passwords. Nothing happens unless you decide to go ahead with one of our two ways to pay, where we only make money when we save you money.</p>
+  </div>
+</section>
+
+<section class="band" id="example">
+  <div class="wrap narrow">
+    <h2>What a check can find</h2>
+    <p class="lede2">In one small business we went through seven recurring bills and brought them from $1,953 to $847 a month, counting the phone bill at its expected new amount. We found an oversized phone plan, a hosting plan far bigger than needed, more devices billed than were in use, and subscriptions we no longer needed. <a href="../#case">See the bill-by-bill example</a>.</p>
+  </div>
+</section>
+
+<section class="band panel" id="send">
+  <div class="wrap narrow">
+    <h2>Send your bills</h2>
+    <p class="lede2">Send the full bill, every page, from the last month or two. You can black out full account numbers and card numbers; we don't need them for the check.</p>
+    <div class="formbox mailbox">
+      <h3>Email your bills to us</h3>
+      <ol>
+        <li>Attach 1 to 10 recent bills from the last month or two (PDFs or photos, every page of each bill).</li>
+        <li>Include your name, business name, phone, and the city your business is in.</li>
+        <li>If you have vendor contracts, attach those too.</li>
+      </ol>
+      <div><a class="btn" href="mailto:yaniknowtrail@gmail.com?subject=Free%20bill%20check">Email yaniknowtrail@gmail.com</a></div>
+      <p class="src">By sending, you confirm you're allowed to share these bills for your business, and you agree to our <a href="../privacy/">privacy notice</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="privacy">
+  <div class="wrap privacy">
+    <h2>How we handle your bills</h2>
+    <ul>
+      <li><b>Only for your check.</b> We use your bills to do your bill check and, if you hire us, for that work. We never sell them or use them for marketing.</li>
+      <li><b>Kept small and deleted.</b> If you don't become a client, we delete your files within 90 days. Ask us any time and we'll delete them sooner.</li>
+      <li><b>No passwords, ever.</b> We never ask for passwords or logins. Black out account and card numbers if you like.</li>
+      <li><b>Few hands.</b> Only the KnowTrail team reads your bills. They pass through the service providers that run our form and email, and the software we use to read documents.</li>
+      <li><b>Full details.</b> Read our <a href="../privacy/">privacy notice</a>.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band panel" id="faq">
+  <div class="wrap narrow">
+    <h2>Questions</h2>
+    <div class="faq">
+      <details><summary>Is it really free?</summary><p>Yes. The check costs nothing and you're under no obligation.</p></details>
+      <details><summary>What happens if you find savings?</summary><p>We send you the estimate. If you want us to make the changes, you choose one of our two ways to pay: $1,500 upfront with our fee taken from your first 4 months of savings, or nothing upfront and we split the savings half and half for 12 months. You approve every change first. <a href="../#savings">See the details</a>.</p></details>
+      <details><summary>Which bills are worth sending?</summary><p>Anything that charges you every month or year: phone and internet, software and subscriptions, card processing, utilities, waste pickup, insurance, equipment leases and service contracts. The bigger and older the bill, the more there usually is to find.</p></details>
+      <details><summary>Do I have to be a certain size?</summary><p>No. The check fits any business with recurring bills, from a single shop to a company with several locations.</p></details>
+    </div>
+  </div>
+</section>
+
+<footer><span>© 2026 KnowTrail</span><span>AI adoption and cost savings for small and mid-size businesses</span></footer>
+</body>
+</html>
